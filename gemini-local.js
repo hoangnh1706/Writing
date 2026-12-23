@@ -62,6 +62,7 @@ export function localGemini() {
             if (raw.length > 40000) throw Error();
           }
           const {
+            stream,
             prompt,
             essay,
             target,
@@ -87,6 +88,14 @@ export function localGemini() {
           )
             throw Error();
           key = getKey();
+          const emit = (event) => {
+            if (!res.headersSent)
+              res.setHeader(
+                "Content-Type",
+                "application/x-ndjson; charset=utf-8",
+              );
+            res.write(JSON.stringify(event) + "\n");
+          };
           const result = await requestOnce(
             {
               provider: "Gemini",
@@ -98,10 +107,22 @@ export function localGemini() {
             target,
             words,
             controller.signal,
+            stream === true ? (partial) => emit({ partial }) : undefined,
           );
+          if (res.headersSent) {
+            emit({ result });
+            return res.end();
+          }
           res.end(JSON.stringify(result));
         } catch (e) {
           if (controller.signal.aborted) return;
+          if (res.headersSent)
+            return res.end(
+              JSON.stringify({
+                error: "Gemini chưa hoàn tất kết quả.",
+                status: 502,
+              }) + "\n",
+            );
           res.statusCode = key ? e.status || 502 : 400;
           res.end(
             JSON.stringify({

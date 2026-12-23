@@ -140,6 +140,41 @@ function WaitStatus({ cancel, started, progress }) {
     </div>
   );
 }
+function LiveGrade({ fields, cancel, essay }) {
+  const [elapsed, setElapsed] = useState(0);
+  useEffect(() => {
+    const start = Date.now(),
+      id = setInterval(
+        () => setElapsed(Math.floor((Date.now() - start) / 1000)),
+        1000,
+      );
+    return () => clearInterval(id);
+  }, []);
+  const ready = ["TR", "CC", "LR", "GRA"].filter((k) => fields[k]);
+  return (
+    <div className="live-grade">
+      <small>
+        {count(essay)} từ · {elapsed}s / 90s ·{" "}
+        {fields.tips
+          ? "Đang hoàn thiện bài nâng cấp"
+          : ready.length === 4
+            ? "Đang kiểm tra lỗi và gợi ý"
+            : "Điểm tạm thời · " + ready.length + "/4 tiêu chí"}
+      </small>
+      {ready.map((k) => (
+        <div key={k}>
+          <b>
+            {k} · {fields[k].score}/9
+          </b>
+          <p>{fields[k].feedback}</p>
+        </div>
+      ))}
+      <button className="change" onClick={cancel}>
+        Hủy chấm
+      </button>
+    </div>
+  );
+}
 function App() {
   const [localConfig, setLocalConfig] = useState(getLocalConfig);
   const [exam, setExam] = useState(() => read("exam", null));
@@ -188,6 +223,8 @@ function App() {
   const task = useRef(null);
   const latest = useRef(drafts);
   latest.current = drafts;
+  const [preview, setPreview] = useState({}),
+    [marks, setMarks] = useState({});
   const [analysisProgress, setAnalysisProgress] = useState(""),
     [gradeProgress, setGradeProgress] = useState("");
   const [pending, setPending] = useState(null);
@@ -207,6 +244,7 @@ function App() {
     cancelAnalysis();
     const controller = new AbortController();
     task.current = controller;
+    setPreview({});
     setPending(Date.now());
     E("");
     try {
@@ -218,6 +256,7 @@ function App() {
         undefined,
         controller.signal,
         setAnalysisProgress,
+        setPreview,
       );
       if (controller.signal.aborted) return;
       const key = draftKey(question);
@@ -303,6 +342,9 @@ function App() {
       M("examSettings");
       return;
     }
+    const controller = new AbortController();
+    gradingTask.current = controller;
+    setMarks({});
     setGrading(true);
     E("");
     try {
@@ -312,17 +354,20 @@ function App() {
         record.essay,
         record.target,
         count(record.essay),
-        undefined,
+        controller.signal,
         setGradeProgress,
+        setMarks,
       );
+      if (controller.signal.aborted) return;
       const result = { ...record, grade };
       const all = history.map((r) => (r.examId === record.examId ? result : r));
       H(all);
       store("history", all);
       R(result);
     } catch (err) {
-      E(err.message);
+      if (!controller.signal.aborted) E(err.message);
     } finally {
+      gradingTask.current = null;
       setGrading(false);
     }
   }
@@ -374,6 +419,7 @@ function App() {
     }
     const controller = new AbortController();
     gradingTask.current = controller;
+    setMarks({});
     setGradeProgress("");
     B("Đang chấm bài");
     E("");
@@ -389,6 +435,7 @@ function App() {
             undefined,
             controller.signal,
             setGradeProgress,
+            setMarks,
           );
       if (controller.signal.aborted) return;
       const r = {
@@ -554,6 +601,36 @@ function App() {
                   </div>
                 </header>
                 <div className="scroll">
+                  {pending && (
+                    <div className="note live-analysis" aria-live="polite">
+                      <b>
+                        {preview.type ||
+                          current.type ||
+                          "Đang nhận diện dạng đề"}
+                      </b>
+                      <p>
+                        {preview.signal ||
+                          (prepared
+                            ? "Bạn có thể xem ngay Ý tưởng và Từ vựng soạn sẵn trong khi chờ AI."
+                            : "Bạn có thể viết bài trong khi chờ AI.")}
+                      </p>
+                      {preview.directions?.map((d) => (
+                        <div key={d.heading}>
+                          <strong>{d.heading}</strong>
+                          <ul>
+                            {d.ideas.map((i) => (
+                              <li key={i.point}>{i.point}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                      {preview.vocabulary && (
+                        <p>
+                          {preview.vocabulary.map((v) => v.phrase).join(" · ")}
+                        </p>
+                      )}
+                    </div>
+                  )}
                   {(data || prepared) && (
                     <div className="tabs">
                       {["Đề gốc", "Ý tưởng", "Dàn bài", "Từ vựng"].map(
@@ -1096,6 +1173,13 @@ function App() {
               )}
             </div>
           )}
+          {grading && (
+            <LiveGrade
+              fields={marks}
+              essay={record.essay}
+              cancel={() => gradingTask.current?.abort()}
+            />
+          )}
           <Report record={record} />
         </Modal>
       )}
@@ -1111,6 +1195,13 @@ function App() {
             <LoaderCircle className="animate-spin" />
             {gradeProgress || "Vui lòng chờ…"}
           </div>
+          {!demo && (
+            <LiveGrade
+              fields={marks}
+              essay={text}
+              cancel={() => gradingTask.current?.abort()}
+            />
+          )}
         </Modal>
       )}
     </>

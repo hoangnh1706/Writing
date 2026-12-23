@@ -76,6 +76,15 @@ export default async function handler(req, res) {
         !Number.isSafeInteger(words)))
   )
     return fail(400, "Kiểm tra đề, bài viết và model.");
+  const controller = new AbortController();
+  res.on("close", () => {
+    if (!res.writableEnded) controller.abort();
+  });
+  const emit = (event) => {
+    if (!res.headersSent)
+      res.setHeader("Content-Type", "application/x-ndjson; charset=utf-8");
+    res.write(JSON.stringify(event) + "\n");
+  };
   try {
     const result = await requestOnce(
       { provider: "Gemini", key, model },
@@ -83,10 +92,20 @@ export default async function handler(req, res) {
       essay,
       target,
       words,
-      new AbortController().signal,
+      controller.signal,
+      input.stream === true ? (partial) => emit({ partial }) : undefined,
     );
+    if (res.headersSent) {
+      emit({ result });
+      return res.end();
+    }
     return res.json(result);
   } catch (e) {
+    if (controller.signal.aborted) return;
+    if (res.headersSent) {
+      emit({ error: "Gemini chưa hoàn tất kết quả.", status: 502 });
+      return res.end();
+    }
     return fail(
       e.status || 502,
       e.status === 429

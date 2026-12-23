@@ -891,3 +891,7 @@ del {
     top: -19px;
   }
 }
+.live-grade, .live-analysis {display:grid;gap:12px;margin:14px 0;line-height:1.55;font-size:14px}
+.live-grade b,.live-analysis strong {color:#176553}
+.live-grade button {justify-self:start}
+.live-analysis ul {padding-left:18px;list-style:disc}

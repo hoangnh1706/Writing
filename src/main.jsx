@@ -1,5 +1,4 @@
-import { studySuggestions } from "./studySuggestions";
-import { topicWords } from "./topicWords";
+import analyses from "./analyses.json";
 import { windowsConfig } from "./models";
 import { Guide } from "./Guide";
 import React, { useState, useEffect, useRef } from "react";
@@ -46,6 +45,7 @@ import {
   read,
   band,
 } from "./Panels";
+const byPrompt = new Map(analyses.map((a) => [a.prompt, a]));
 const draftKey = (x) =>
   x.copyId || (x.id != null ? "bank-" + x.id : "custom-" + x.prompt);
 function getLocalConfig() {
@@ -206,7 +206,8 @@ function App() {
     area = useRef();
   const draft = drafts[draftKey(q)] || {},
     text = exam ? exam.essay : demo ? demoText : draft.essay || "",
-    data = exam ? null : demo ? sample : draft.analysis,
+    savedAnalysis = byPrompt.get(q.prompt),
+    data = exam ? null : demo ? sample : savedAnalysis || draft.analysis,
     n = count(text);
   function store(k, v) {
     try {
@@ -383,7 +384,7 @@ function App() {
     cancelAnalysis();
     A(false);
     Q(x);
-    T(0);
+    T(byPrompt.has(x.prompt) ? 1 : 0);
     F(false);
     M("");
     E("");
@@ -459,8 +460,7 @@ function App() {
     }
   }
   const current = exam || (demo ? bank[0] : q);
-  const prepared =
-    !exam && !data && studySuggestions(current.id, topicWords(current.id));
+
   const studyKey = (demo ? "demo-" : "") + draftKey(current);
   function resize(e) {
     const r = grid.current.getBoundingClientRect();
@@ -600,7 +600,7 @@ function App() {
                     </button>
                   </div>
                 </header>
-                <div className="scroll">
+                <div className="scroll" key={studyKey}>
                   {pending && (
                     <div className="note live-analysis" aria-live="polite">
                       <b>
@@ -610,9 +610,7 @@ function App() {
                       </b>
                       <p>
                         {preview.signal ||
-                          (prepared
-                            ? "Bạn có thể xem ngay Ý tưởng và Từ vựng soạn sẵn trong khi chờ AI."
-                            : "Bạn có thể viết bài trong khi chờ AI.")}
+                          "Bạn có thể viết bài trong khi chờ AI."}
                       </p>
                       {preview.directions?.map((d) => (
                         <div key={d.heading}>
@@ -631,40 +629,36 @@ function App() {
                       )}
                     </div>
                   )}
-                  {(data || prepared) && (
+                  {data && (
                     <div className="tabs">
                       {["Đề gốc", "Ý tưởng", "Dàn bài", "Từ vựng"].map(
-                        (label, i) =>
-                          !data && i === 2 ? null : (
-                            <button
-                              key={i}
-                              className={tab === i ? "active" : ""}
-                              onClick={(event) => {
-                                T(i);
-                                event.currentTarget
-                                  .closest(".scroll")
-                                  ?.scrollTo(0, 0);
-                              }}
-                            >
-                              {label}
-                            </button>
-                          ),
+                        (label, i) => (
+                          <button
+                            key={i}
+                            className={tab === i ? "active" : ""}
+                            onClick={(event) => {
+                              T(i);
+                              event.currentTarget
+                                .closest(".scroll")
+                                ?.scrollTo(0, 0);
+                            }}
+                          >
+                            {label}
+                          </button>
+                        ),
                       )}
                     </div>
                   )}
-                  {(tab === 3 || tab === 1) && prepared ? (
-                    <>
+                  {tab && data && savedAnalysis && !demo ? (
+                    <div className="saved-analysis">
                       <small>
-                        Gợi ý soạn sẵn · Phân tích đề để xem dàn bài AI
+                        <CloudCheck size={15} /> Phân tích có sẵn ·{" "}
+                        {current.term || "Kho đề"}
                       </small>
-                      <Reference
-                        tab={tab}
-                        data={prepared}
-                        studyKey={studyKey}
-                        key={studyKey + tab}
-                      />
-                    </>
-                  ) : tab && data ? (
+                      <p lang="en">{current.prompt}</p>
+                    </div>
+                  ) : null}
+                  {tab && data ? (
                     <Reference
                       tab={tab}
                       data={data}
@@ -988,7 +982,7 @@ function App() {
               onClick={() => {
                 const custom = { prompt: input.trim() };
                 choose(custom);
-                analyze(custom);
+                if (!byPrompt.has(custom.prompt)) analyze(custom);
               }}
             >
               <Sparkles />

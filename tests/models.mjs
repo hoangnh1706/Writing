@@ -29,6 +29,8 @@ try {
   assert.equal(await a.inputValue(), "gemini-3.5-flash-lite");
   assert.equal(await g.inputValue(), "gemini-3.1-pro-preview");
   await click("Đóng");
+  await click("Nhập đề riêng");
+  await p.locator("dialog textarea").fill("A custom writing prompt.");
   await click("Phân tích đề");
   await p.getByText("Pursuing a degree").waitFor();
   await click("Từ vựng");

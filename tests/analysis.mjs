@@ -26,9 +26,12 @@ try {
     await wait;
     await p.getByText("Hủy", { exact: true }).waitFor();
   }
-  await start();
   await click("Từ vựng");
   assert.equal(await p.locator(".phrase").count(), 12);
+  await click("Nhập đề riêng");
+  await p.locator("dialog textarea").fill("Custom writing prompt");
+  await click("Vào viết");
+  await start();
   await write.fill("My first sentence.");
   await click("Hủy");
   await start();
@@ -45,11 +48,14 @@ try {
   assert.equal(await write.inputValue(), "My latest draft while waiting.");
   await click("Kho đề");
   await p.locator(".entry").first().click();
+  await click("Nhập đề riêng");
+  await p.locator("dialog textarea").fill("Another writing prompt");
+  await click("Vào viết");
   await start();
   await click("Đổi đề");
   await p.locator(".entry").nth(1).click();
   await pending[3].fulfill({ json: sample }).catch(() => {});
-  await p.getByRole("button", { name: "Phân tích đề", exact: true }).waitFor();
+  await p.getByRole("button", { name: "Dàn bài", exact: true }).waitFor();
   assert.equal(await p.getByText("Pursuing a degree").count(), 0);
   assert.deepEqual(errors, []);
   console.log(

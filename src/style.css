@@ -895,3 +895,6 @@ del {
 .live-grade b,.live-analysis strong {color:#176553}
 .live-grade button {justify-self:start}
 .live-analysis ul {padding-left:18px;list-style:disc}
+.saved-analysis {margin: 12px 0 18px;padding: 14px 16px;border-radius: 12px;background:#f1f8f6;color:#213e39}
+.saved-analysis small {display:flex;align-items:center;gap:6px;color:#166453;font-weight:600}
+.saved-analysis p {font-size:14px;line-height:1.55;margin-top:6px}

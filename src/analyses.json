@@ -1,0 +1,3406 @@
+[
+  {
+    "prompt": "Some people think that a university degree leads to better job opportunities and higher income, others think that getting a job right after high school leads to quicker financial independence. Discuss both views and give your opinion.",
+    "type": "Discussion",
+    "signal": "“Discuss both views and give your opinion” yêu cầu giải thích cả hai lựa chọn và nêu quan điểm cá nhân. Phân biệt thu nhập sớm với triển vọng dài hạn.",
+    "vocabulary": [
+      {
+        "phrase": "build a professional network",
+        "meaning": "xây dựng mạng lưới quan hệ nghề nghiệp",
+        "example": "University internships help students build a professional network before graduation."
+      },
+      {
+        "phrase": "acquire transferable skills",
+        "meaning": "rèn kỹ năng dùng được trong nhiều nghề",
+        "example": "Students acquire transferable skills when they manage complex group projects."
+      },
+      {
+        "phrase": "gain a competitive edge",
+        "meaning": "giành lợi thế cạnh tranh",
+        "example": "Applicants with technical qualifications often gain a competitive edge in recruitment."
+      },
+      {
+        "phrase": "avoid student debt",
+        "meaning": "tránh nợ vay sinh viên",
+        "example": "A paid apprenticeship allows school leavers to avoid student debt."
+      },
+      {
+        "phrase": "explore career options",
+        "meaning": "khám phá các lựa chọn nghề nghiệp",
+        "example": "Temporary jobs help young adults explore career options before committing to a degree."
+      },
+      {
+        "phrase": "earn a steady income",
+        "meaning": "có thu nhập đều đặn",
+        "example": "Apprentices earn a steady income while learning a skilled trade."
+      },
+      {
+        "phrase": "pursue higher education",
+        "meaning": "theo học bậc đại học hoặc cao hơn",
+        "example": "Many students pursue higher education to qualify for careers in engineering."
+      },
+      {
+        "phrase": "enter the workforce",
+        "meaning": "bắt đầu đi làm",
+        "example": "Some school leavers enter the workforce to help support their families."
+      },
+      {
+        "phrase": "gain practical experience",
+        "meaning": "tích lũy kinh nghiệm thực tế",
+        "example": "Apprentices gain practical experience by repairing equipment under the guidance of skilled technicians."
+      },
+      {
+        "phrase": "achieve financial independence",
+        "meaning": "đạt được sự tự chủ tài chính",
+        "example": "A regular wage can help young adults achieve financial independence sooner."
+      },
+      {
+        "phrase": "long-term earning potential",
+        "meaning": "khả năng tạo thu nhập về lâu dài",
+        "example": "Formal qualifications can improve a graduate’s long-term earning potential in specialist professions."
+      },
+      {
+        "phrase": "shoulder the cost of tuition",
+        "meaning": "gánh chi phí học đại học",
+        "example": "Students who shoulder the cost of tuition often work part-time during their studies."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Pursuing a degree",
+        "ideas": [
+          {
+            "point": "University placements introduce students to employers who may later offer them jobs.",
+            "vocab": "build a professional network · xây dựng mạng lưới nghề nghiệp"
+          },
+          {
+            "point": "Research projects teach graduates to evaluate evidence across different industries.",
+            "vocab": "acquire transferable skills · rèn kỹ năng dùng được trong nhiều nghề"
+          },
+          {
+            "point": "A degree opens the door to regulated professions such as engineering.",
+            "vocab": "professional qualifications · bằng cấp chuyên môn"
+          },
+          {
+            "point": "Specialist skills can raise a graduate’s earnings over time.",
+            "vocab": "long-term earning potential · tiềm năng thu nhập dài hạn"
+          }
+        ]
+      },
+      {
+        "heading": "Entering the workforce",
+        "ideas": [
+          {
+            "point": "Trying several entry-level roles can prevent an expensive choice of the wrong degree.",
+            "vocab": "explore career options · khám phá các lựa chọn nghề nghiệp"
+          },
+          {
+            "point": "Experienced school leavers may qualify for promotion before their peers graduate.",
+            "vocab": "career progression · thăng tiến trong nghề nghiệp"
+          },
+          {
+            "point": "School leavers earn an income without taking on tuition debt.",
+            "vocab": "financial independence · tự chủ tài chính"
+          },
+          {
+            "point": "Paid apprenticeships combine practical skills with a regular wage.",
+            "vocab": "on-the-job training · đào tạo tại nơi làm việc"
+          }
+        ]
+      }
+    ],
+    "outline": [
+      {
+        "starter": "School leavers face a choice between earning immediately and investing in a degree.",
+        "guide": "Đổi “get a job” thành “entering the workforce” và dùng cụm V-ing làm chủ ngữ. Diễn đạt lại hai lựa chọn, sau đó chốt quan điểm bằng cấp đáng đầu tư nếu nghề nghiệp yêu cầu chuyên môn."
+      },
+      {
+        "starter": "For students with limited means, starting work offers an immediate advantage.",
+        "guide": "CAR · Point — early income. Context — a school leaver with little family support. Explanation — paid work replaces tuition costs with earnings. Example — a garage apprentice pays for transport from wages. Result — less dependence on parents. Link — immediate financial independence."
+      },
+      {
+        "starter": "A degree, however, can unlock careers that experience alone cannot secure.",
+        "guide": "CAR · Point — access to skilled work. Context — engineering mistakes can endanger lives. Explanation — employers need evidence of specialist training. Example — an engineer calculates bridge loads. Result — qualified graduates can take on more responsibility. Link — better long-term pay."
+      },
+      {
+        "starter": "Ultimately, the value of a degree depends on the career a student intends to pursue.",
+        "guide": "Cân nhắc hai mốc thời gian và nhắc lại lựa chọn ưu tiên."
+      }
+    ]
+  },
+  {
+    "prompt": "The advancement of Internet technology means people do not need to travel to foreign countries to understand how people in other places live. To what extent do you agree or disagree?",
+    "type": "Opinion",
+    "vocabulary": [
+      {
+        "phrase": "access local perspectives",
+        "meaning": "tiếp cận góc nhìn bản địa",
+        "example": "Online interviews let people access local perspectives without paying for flights."
+      },
+      {
+        "phrase": "compare cultural practices",
+        "meaning": "so sánh tập quán văn hóa",
+        "example": "Students can compare cultural practices across countries through international video exchanges."
+      },
+      {
+        "phrase": "follow daily routines",
+        "meaning": "theo dõi nếp sinh hoạt",
+        "example": "Viewers can follow daily routines in rural communities through video diaries."
+      },
+      {
+        "phrase": "maintain cross-cultural friendships",
+        "meaning": "duy trì tình bạn xuyên văn hóa",
+        "example": "Messaging apps help learners maintain cross-cultural friendships beyond a single visit."
+      },
+      {
+        "phrase": "recognise non-verbal cues",
+        "meaning": "nhận biết tín hiệu phi ngôn ngữ",
+        "example": "In crowded markets, visitors learn to recognise non-verbal cues that subtitles omit."
+      },
+      {
+        "phrase": "challenge stereotypes",
+        "meaning": "phá bỏ định kiến",
+        "example": "Unexpected encounters can challenge stereotypes reinforced by selective online content."
+      },
+      {
+        "phrase": "experience local hospitality",
+        "meaning": "trải nghiệm lòng hiếu khách địa phương",
+        "example": "Travellers experience local hospitality when families invite them to share meals."
+      },
+      {
+        "phrase": "navigate unfamiliar situations",
+        "meaning": "xoay xở trong hoàn cảnh lạ",
+        "example": "Guests must navigate unfamiliar situations when local etiquette differs from their own."
+      },
+      {
+        "phrase": "gain first-hand experience",
+        "meaning": "trải nghiệm trực tiếp",
+        "example": "Visitors gain first-hand experience of local customs by staying with host families."
+      },
+      {
+        "phrase": "bridge cultural gaps",
+        "meaning": "thu hẹp khác biệt văn hóa",
+        "example": "Online exchanges can bridge cultural gaps between students in different countries."
+      },
+      {
+        "phrase": "everyday social norms",
+        "meaning": "quy tắc ứng xử thường ngày",
+        "example": "Travel can reveal everyday social norms that rarely appear in documentaries."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "What the Internet offers",
+        "ideas": [
+          {
+            "point": "Online interviews let people access local perspectives without paying for flights.",
+            "vocab": "access local perspectives · tiếp cận góc nhìn bản địa"
+          },
+          {
+            "point": "Students can compare cultural practices across countries through international video exchanges.",
+            "vocab": "compare cultural practices · so sánh tập quán văn hóa"
+          },
+          {
+            "point": "Viewers can follow daily routines in rural communities through video diaries.",
+            "vocab": "follow daily routines · theo dõi nếp sinh hoạt"
+          },
+          {
+            "point": "Messaging apps help learners maintain cross-cultural friendships beyond a single visit.",
+            "vocab": "maintain cross-cultural friendships · duy trì tình bạn xuyên văn hóa"
+          }
+        ]
+      },
+      {
+        "heading": "What travel adds",
+        "ideas": [
+          {
+            "point": "In crowded markets, visitors learn to recognise non-verbal cues that subtitles omit.",
+            "vocab": "recognise non-verbal cues · nhận biết tín hiệu phi ngôn ngữ"
+          },
+          {
+            "point": "Unexpected encounters can challenge stereotypes reinforced by selective online content.",
+            "vocab": "challenge stereotypes · phá bỏ định kiến"
+          },
+          {
+            "point": "Travellers experience local hospitality when families invite them to share meals.",
+            "vocab": "experience local hospitality · trải nghiệm lòng hiếu khách địa phương"
+          },
+          {
+            "point": "Guests must navigate unfamiliar situations when local etiquette differs from their own.",
+            "vocab": "navigate unfamiliar situations · xoay xở trong hoàn cảnh lạ"
+          }
+        ]
+      }
+    ],
+    "signal": "“To what extent” hỏi mức độ đồng ý với việc không cần đi nước ngoài. Chuyển “understand” thành “an understanding of” và phân biệt biết thông tin với trải nghiệm trực tiếp.",
+    "outline": [
+      {
+        "starter": "Online media can build an understanding of everyday life abroad, but they cannot fully replace first-hand experience.",
+        "guide": "“To what extent” hỏi mức độ đồng ý với việc không cần đi nước ngoài. Chuyển “understand” thành “an understanding of” và phân biệt biết thông tin với trải nghiệm trực tiếp."
+      },
+      {
+        "starter": "Digital access makes it possible to learn from a wider range of residents than a short trip allows.",
+        "guide": "Một học sinh ít tiền có thể phỏng vấn cả người ở thành phố lẫn nông thôn qua video. So sánh lịch sinh hoạt của họ để chỉ ra thông tin trực tuyến có chiều rộng."
+      },
+      {
+        "starter": "Some social conventions, however, only become clear when visitors must respond to them.",
+        "guide": "Khi ăn cùng gia đình bản xứ, khách phải nhận ra lúc nào nên từ chối lời mời. Phản ứng của chủ nhà giúp sửa hiểu lầm mà video dựng sẵn thường bỏ qua."
+      },
+      {
+        "starter": "Travel is therefore optional for acquiring background knowledge but valuable for interpreting unfamiliar social cues.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "The spread of Western fast food chains has affected local eating habits and culinary traditions. However, there are ways to counter this effect and promote the preservation of traditional diets. Identify the causes of the spread of Western fast food and propose solutions to help preserve and promote local culinary traditions.",
+    "type": "Problem & Solution",
+    "signal": "Cụm từ 'Identify the causes of the spread of Western fast food and propose solutions' yêu cầu bài viết thực hiện hai nhiệm vụ rõ ràng: (1) phân tích nguyên nhân dẫn đến sự lan rộng của chuỗi thức ăn nhanh phương Tây, và (2) đề xuất giải pháp để bảo tồn và phát huy ẩm thực truyền thống địa phương.",
+    "directions": [
+      {
+        "heading": "Causes of the spread of Western fast food chains",
+        "ideas": [
+          {
+            "point": "Busy urban professionals choose fast food because drive-thru and delivery services save time during short lunch breaks.",
+            "vocab": "hectic urban lifestyle (lối sống đô thị bận rộn)"
+          },
+          {
+            "point": "Multinational chains use aggressive social media campaigns and celebrity endorsements to attract young consumers.",
+            "vocab": "aggressive marketing strategies (chiến lược tiếp thị rầm rộ)"
+          },
+          {
+            "point": "Standardized supply chains allow franchises to offer cheap combo meals that undercut independent local eateries.",
+            "vocab": "affordable pricing models (mô hình định giá phải chăng)"
+          },
+          {
+            "point": "Young people often view Western dining spaces with air conditioning and free Wi-Fi as trendy social hubs.",
+            "vocab": "perceived social status (địa vị xã hội được cảm nhận)"
+          }
+        ]
+      },
+      {
+        "heading": "Solutions to preserve and promote local culinary traditions",
+        "ideas": [
+          {
+            "point": "Governments can subsidize local farmers and traditional restaurants to keep authentic ingredients affordable for families.",
+            "vocab": "financial subsidies (trợ cấp tài chính)"
+          },
+          {
+            "point": "Schools can integrate hands-on cooking classes into the curriculum so children learn traditional recipes early.",
+            "vocab": "culinary heritage education (giáo dục di sản ẩm thực)"
+          },
+          {
+            "point": "Local chefs can modernize traditional dishes into convenient grab-and-go boxes to compete with Western chains.",
+            "vocab": "convenient packaging (bao bì tiện lợi)"
+          },
+          {
+            "point": "Tourism boards can organize annual street food festivals to boost pride and attract both locals and visitors.",
+            "vocab": "cultural food festivals (lễ hội ẩm thực văn hóa)"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "phrase": "culinary traditions",
+        "meaning": "truyền thống ẩm thực",
+        "example": "Many families still pass down their culinary traditions through generations."
+      },
+      {
+        "phrase": "eating habits",
+        "meaning": "thói quen ăn uống",
+        "example": "Busy work schedules have significantly changed people's daily eating habits."
+      },
+      {
+        "phrase": "multinational corporations",
+        "meaning": "các tập đoàn đa quốc gia",
+        "example": "Large multinational corporations often dominate the local food market."
+      },
+      {
+        "phrase": "convenient lifestyle",
+        "meaning": "lối sống tiện lợi",
+        "example": "Modern consumers increasingly prefer a convenient lifestyle over home cooking."
+      },
+      {
+        "phrase": "traditional diets",
+        "meaning": "chế độ ăn truyền thống",
+        "example": "Traditional diets usually contain more fresh vegetables than fast food."
+      },
+      {
+        "phrase": "preserve cultural identity",
+        "meaning": "bảo tồn bản sắc văn hóa",
+        "example": "Supporting local restaurants helps communities preserve cultural identity effectively."
+      },
+      {
+        "phrase": "aggressive marketing",
+        "meaning": "tiếp thị rầm rộ",
+        "example": "Teenagers are easily influenced by aggressive marketing on social media."
+      },
+      {
+        "phrase": "authentic ingredients",
+        "meaning": "nguyên liệu chuẩn vị",
+        "example": "Local chefs rely on authentic ingredients to create memorable dishes."
+      },
+      {
+        "phrase": "time-pressed consumers",
+        "meaning": "người tiêu dùng bận rộn",
+        "example": "Fast food outlets specifically target time-pressed consumers in big cities."
+      },
+      {
+        "phrase": "promote local cuisine",
+        "meaning": "quảng bá ẩm thực địa phương",
+        "example": "Public food festivals are a great way to promote local cuisine."
+      }
+    ],
+    "outline": [
+      {
+        "starter": "The rapid expansion of Western fast food chains has significantly altered local eating habits, yet practical measures can still safeguard traditional diets.",
+        "guide": "Introduction: Paraphrase đề bài và nêu luận điểm (thesis). Chú ý chuyển đổi danh từ/động từ: danh từ 'spread' trong đề được chuyển thành cụm danh từ 'The rapid expansion' làm chủ ngữ để tạo văn phong học thuật tự nhiên, kết hợp nêu rõ hai nhiệm vụ của bài là phân tích nguyên nhân và đề xuất giải pháp."
+      },
+      {
+        "starter": "One primary driver behind the popularity of Western fast food is the increasingly hectic urban lifestyle.",
+        "guide": "Body 1 (Chọn ý 1 từ Heading 1): Áp dụng cấu trúc CAR. Point: Nêu nguyên nhân chính là lối sống đô thị bận rộn. Context: Nhân viên văn phòng và sinh viên tại các thành phố lớn thường có thời gian nghỉ trưa ngắn và lịch trình dày đặc. Explanation & Example: Thay vì dành hàng giờ đi chợ và nấu nướng, họ chọn các chuỗi thức ăn nhanh có dịch vụ giao hàng tận nơi hoặc mua mang đi như McDonald's hay KFC để tiết kiệm thời gian. Result: Thói quen tiêu thụ đồ ăn nhanh dần thay thế các bữa cơm gia đình truyền thống. Link: Chính nhu cầu tiện lợi này đã thúc đẩy sự lan rộng nhanh chóng của các thương hiệu phương Tây."
+      },
+      {
+        "starter": "To counter this trend, governments and schools should collaborate to promote culinary heritage education and modernize local dishes.",
+        "guide": "Body 2 (Chọn ý 2 từ Heading 2): Áp dụng cấu trúc CAR. Point: Đề xuất giải pháp kết hợp giáo dục di sản ẩm thực và hiện đại hóa món ăn địa phương. Context: Thế hệ trẻ hiện nay ít có cơ hội tiếp xúc với cách chế biến món truyền thống tại nhà. Explanation & Example: Nhà trường có thể đưa các lớp học nấu ăn thực hành vào chương trình ngoại khóa, đồng thời các quán ăn địa phương có thể đóng gói các món như phở hay cơm tấm thành hộp tiện lợi để cạnh tranh trực tiếp với đồ ăn nhanh. Result: Người trẻ vừa hiểu giá trị văn hóa của món ăn quê hương, vừa dễ dàng tiếp cận chúng trong cuộc sống bận rộn. Link: Nhờ vậy, ẩm thực truyền thống sẽ được bảo tồn và phát triển bền vững trước sức ép của chuỗi thức ăn nhanh."
+      },
+      {
+        "starter": "In conclusion, while time constraints in modern cities fuel the rise of Western fast food, targeted educational and business adaptations can effectively preserve local culinary traditions.",
+        "guide": "Conclusion: Tóm tắt lại nguyên nhân cốt lõi (áp lực thời gian ở đô thị) và giải pháp chính (giáo dục và thích nghi mô hình kinh doanh), khẳng định lại khả năng bảo tồn ẩm thực truyền thống."
+      }
+    ],
+    "usedModel": "gemini-4-hydrogen"
+  },
+  {
+    "prompt": "University rankings often influence where students choose to apply and enroll. However, rankings may not always be the best indicator of academic quality. Discuss the impact of university rankings on student decision-making and explore whether they are a reliable measure of academic quality.",
+    "type": "Two-part Question",
+    "vocabulary": [
+      {
+        "phrase": "narrow down choices",
+        "meaning": "thu hẹp các lựa chọn",
+        "example": "Rankings help international students narrow down choices from hundreds of universities."
+      },
+      {
+        "phrase": "institutional prestige",
+        "meaning": "uy tín của trường",
+        "example": "Applicants may value institutional prestige over a course that matches their interests."
+      },
+      {
+        "phrase": "shape employer perceptions",
+        "meaning": "định hình cách nhà tuyển dụng nhìn nhận",
+        "example": "Families favour famous universities because rankings can shape employer perceptions."
+      },
+      {
+        "phrase": "attract overseas applicants",
+        "meaning": "thu hút người học quốc tế",
+        "example": "A high global position can attract overseas applicants unfamiliar with local colleges."
+      },
+      {
+        "phrase": "graduate outcomes",
+        "meaning": "kết quả nghề nghiệp sau tốt nghiệp",
+        "example": "Comparing graduate outcomes can reveal how well courses prepare students for work."
+      },
+      {
+        "phrase": "student satisfaction",
+        "meaning": "mức độ hài lòng của sinh viên",
+        "example": "Surveys of student satisfaction capture experiences that publication counts overlook."
+      },
+      {
+        "phrase": "subject-specific rankings",
+        "meaning": "bảng xếp hạng theo ngành",
+        "example": "Applicants can use subject-specific rankings to identify strong departments at smaller universities."
+      },
+      {
+        "phrase": "varying assessment criteria",
+        "meaning": "tiêu chí đánh giá khác nhau",
+        "example": "Tables use varying assessment criteria and may rank the same institution differently."
+      },
+      {
+        "phrase": "assess teaching quality",
+        "meaning": "đánh giá chất lượng giảng dạy",
+        "example": "Applicants should assess teaching quality by talking to current students."
+      },
+      {
+        "phrase": "research output",
+        "meaning": "số lượng và kết quả nghiên cứu",
+        "example": "A university’s research output may reveal little about undergraduate teaching."
+      },
+      {
+        "phrase": "make informed decisions",
+        "meaning": "đưa ra quyết định có cơ sở",
+        "example": "Detailed course descriptions help prospective students make informed decisions."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Influence on applicants",
+        "ideas": [
+          {
+            "point": "Rankings help international students narrow down choices from hundreds of universities.",
+            "vocab": "narrow down choices · thu hẹp các lựa chọn"
+          },
+          {
+            "point": "Applicants may value institutional prestige over a course that matches their interests.",
+            "vocab": "institutional prestige · uy tín của trường"
+          },
+          {
+            "point": "Families favour famous universities because rankings can shape employer perceptions.",
+            "vocab": "shape employer perceptions · định hình cách nhà tuyển dụng nhìn nhận"
+          },
+          {
+            "point": "A high global position can attract overseas applicants unfamiliar with local colleges.",
+            "vocab": "attract overseas applicants · thu hút người học quốc tế"
+          }
+        ]
+      },
+      {
+        "heading": "Limits of rankings",
+        "ideas": [
+          {
+            "point": "Comparing graduate outcomes can reveal how well courses prepare students for work.",
+            "vocab": "graduate outcomes · kết quả nghề nghiệp sau tốt nghiệp"
+          },
+          {
+            "point": "Surveys of student satisfaction capture experiences that publication counts overlook.",
+            "vocab": "student satisfaction · mức độ hài lòng của sinh viên"
+          },
+          {
+            "point": "Applicants can use subject-specific rankings to identify strong departments at smaller universities.",
+            "vocab": "subject-specific rankings · bảng xếp hạng theo ngành"
+          },
+          {
+            "point": "Tables use varying assessment criteria and may rank the same institution differently.",
+            "vocab": "varying assessment criteria · tiêu chí đánh giá khác nhau"
+          }
+        ]
+      }
+    ],
+    "signal": "“Discuss the impact” và “explore whether” đòi hỏi hai câu trả lời. Phân biệt ảnh hưởng lên lựa chọn với độ tin cậy khi đo chất lượng giảng dạy.",
+    "outline": [
+      {
+        "starter": "University rankings simplify the search for a degree, yet they offer only partial evidence of teaching quality.",
+        "guide": "“Discuss the impact” và “explore whether” đòi hỏi hai câu trả lời. Phân biệt ảnh hưởng lên lựa chọn với độ tin cậy khi đo chất lượng giảng dạy."
+      },
+      {
+        "starter": "A familiar ranking can determine which universities applicants consider in the first place.",
+        "guide": "Với hàng trăm lựa chọn, học sinh lọc theo thứ hạng để tiết kiệm thời gian. Minh họa bằng việc bỏ qua một chương trình địa phương có thực tập tốt vì trường nằm ngoài tốp đầu."
+      },
+      {
+        "starter": "The factors that raise an institution’s rank may tell undergraduates little about their classroom experience.",
+        "guide": "Đối chiếu số trích dẫn nghiên cứu với thời gian giảng viên phản hồi bài. Một khoa công bố nhiều vẫn có lớp đông, nên cần xem thêm sĩ số và phản hồi sinh viên."
+      },
+      {
+        "starter": "Rankings can guide an initial shortlist, but applicants should judge individual courses using evidence about teaching.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Many people believe that high school and younger students should be allowed to use devices, e.g., phones, iPads, and computers, to assist learning in class. Others, however, maintain that they are still too young to control the devices they use, so there might be more harm than good. But like it or not, technology has increasingly become an integral part of education. How can technology be effectively used in the classroom? Write an essay to present some solutions to effective use of technology among younger learners. Support your essay with evidence.",
+    "type": "Problem & Solution",
+    "signal": "\"How can technology be effectively used in the classroom? Write an essay to present some solutions to effective use of technology among younger learners.\" Mặc dù đề bài mở đầu bằng hai luồng ý kiến trái chiều về việc cho học sinh dùng thiết bị điện tử, câu hỏi chốt yêu cầu trình bày các giải pháp (solutions) để sử dụng công nghệ hiệu quả cho học sinh nhỏ tuổi. Do đó, dạng bài gần nhất là Problem & Solution, tập trung vào các biện pháp khả thi thay vì tranh luận nên hay không nên.",
+    "directions": [
+      {
+        "heading": "School-level policies and technical controls",
+        "ideas": [
+          {
+            "point": "Schools can install content-filtering software on classroom tablets to block social media and gaming websites during lessons.",
+            "vocab": "content-filtering software (phần mềm lọc nội dung)"
+          },
+          {
+            "point": "Teachers should set strict time limits for device usage, such as allowing screens only during specific 15-minute interactive tasks.",
+            "vocab": "strict time limits (giới hạn thời gian nghiêm ngặt)"
+          },
+          {
+            "point": "Administrators can provide regular workshops to train teachers on how to monitor student screens and troubleshoot technical issues.",
+            "vocab": "monitor student screens (giám sát màn hình học sinh)"
+          },
+          {
+            "point": "Schools may adopt a centralized device-management system that locks students into a single educational app during exams or quizzes.",
+            "vocab": "centralized device-management system (hệ thống quản lý thiết bị tập trung)"
+          }
+        ]
+      },
+      {
+        "heading": "Pedagogical integration and digital literacy",
+        "ideas": [
+          {
+            "point": "Teachers can use interactive quiz platforms like Kahoot to turn passive screen time into active, whole-class participation.",
+            "vocab": "interactive quiz platforms (nền tảng trắc nghiệm tương tác)"
+          },
+          {
+            "point": "Schools should integrate digital literacy lessons into the curriculum so younger learners know how to evaluate online sources safely.",
+            "vocab": "digital literacy lessons (bài học về hiểu biết kỹ thuật số)"
+          },
+          {
+            "point": "Educators can assign collaborative multimedia projects where students work in small groups on one shared laptop rather than individual phones.",
+            "vocab": "collaborative multimedia projects (dự án đa phương tiện hợp tác)"
+          },
+          {
+            "point": "Parents and teachers can establish clear home-school guidelines to reinforce responsible device habits both in class and during homework.",
+            "vocab": "responsible device habits (thói quen sử dụng thiết bị có trách nhiệm)"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "phrase": "digital literacy",
+        "meaning": "hiểu biết và kỹ năng sử dụng công nghệ số",
+        "example": "Teaching digital literacy helps younger students navigate online information safely."
+      },
+      {
+        "phrase": "screen time",
+        "meaning": "thời gian sử dụng màn hình thiết bị điện tử",
+        "example": "Teachers should carefully limit screen time during daily classroom activities."
+      },
+      {
+        "phrase": "educational apps",
+        "meaning": "ứng dụng giáo dục",
+        "example": "Interactive educational apps can make complex math concepts easier to understand."
+      },
+      {
+        "phrase": "online distractions",
+        "meaning": "sự xao nhãng trên mạng",
+        "example": "Strict school Wi-Fi filters reduce online distractions during important lessons."
+      },
+      {
+        "phrase": "active participation",
+        "meaning": "sự tham gia chủ động",
+        "example": "Classroom polling tools encourage active participation from shy younger learners."
+      },
+      {
+        "phrase": "technical support",
+        "meaning": "hỗ trợ kỹ thuật",
+        "example": "Schools need reliable technical support to keep classroom devices running smoothly."
+      },
+      {
+        "phrase": "responsible use",
+        "meaning": "sự sử dụng có trách nhiệm",
+        "example": "Clear rules promote the responsible use of tablets among high school students."
+      },
+      {
+        "phrase": "learning outcomes",
+        "meaning": "kết quả học tập",
+        "example": "Well-planned technology integration can significantly improve student learning outcomes."
+      },
+      {
+        "phrase": "classroom management",
+        "meaning": "quản lý lớp học",
+        "example": "Effective classroom management prevents students from playing games on their phones."
+      },
+      {
+        "phrase": "collaborative learning",
+        "meaning": "học tập hợp tác",
+        "example": "Shared laptops foster collaborative learning during group science projects."
+      }
+    ],
+    "outline": [
+      {
+        "starter": "While allowing younger students to use personal devices in class raises concerns about distraction, schools can ensure effective technology use by combining technical controls with purposeful teaching methods.",
+        "guide": "Mở bài gồm hai phần: diễn đạt lại bối cảnh đề bài và nêu luận điểm giải pháp. Chú ý biến đổi động từ 'allow' trong đề thành cụm danh động từ làm chủ ngữ ('allowing younger students to use personal devices') để câu văn tự nhiên mà không cần ép từ đồng nghĩa. Sau đó nêu rõ hai hướng giải pháp chính sẽ trình bày ở thân bài."
+      },
+      {
+        "starter": "One practical solution is for schools to implement strict technical controls and clear usage boundaries in the classroom.",
+        "guide": "Áp dụng mô hình CAR: Topic sentence (Point) nêu giải pháp kiểm soát kỹ thuật tại trường. Context: học sinh cấp dưới thường dễ bị cám dỗ bởi mạng xã hội và trò chơi khi cầm thiết bị riêng. Explanation: nhà trường cài đặt phần mềm lọc nội dung (content-filtering software) và hệ thống quản lý tập trung để khóa quyền truy cập ngoài bài học. Example: trong giờ tiếng Anh 45 phút, giáo viên chỉ mở quyền dùng máy tính bảng trong 15 phút làm bài tập nghe và chặn hoàn toàn các trang giải trí. Result: học sinh không thể xao nhãng, tập trung vào nhiệm vụ được giao. Link: cách làm này giúp công nghệ phục vụ đúng mục tiêu học tập thay vì gây hại."
+      },
+      {
+        "starter": "Another effective approach is integrating interactive teaching methods alongside digital literacy education.",
+        "guide": "Áp dụng mô hình CAR: Topic sentence (Point) nêu giải pháp kết hợp phương pháp giảng dạy tương tác và giáo dục kỹ năng số. Context: nếu chỉ dùng thiết bị để đọc tài liệu thụ động, học sinh sẽ nhanh chán và tìm cách chuyển sang ứng dụng khác. Explanation: giáo viên sử dụng các nền tảng trắc nghiệm tương tác (interactive quiz platforms) kết hợp dạy kỹ năng sử dụng thiết bị có trách nhiệm. Example: trong tiết khoa học, học sinh làm việc nhóm trên một máy tính chung để thực hiện dự án đa phương tiện và trả lời câu hỏi nhanh trên Kahoot. Result: học sinh tham gia chủ động (active participation) và hình thành thói quen dùng công nghệ lành mạnh. Link: điều này đảm bảo việc ứng dụng công nghệ mang lại hiệu quả thực chất cho người học nhỏ tuổi."
+      },
+      {
+        "starter": "In conclusion, although younger learners may struggle with self-control, schools can maximize the educational benefits of technology through clear technical boundaries and engaging, well-guided instruction.",
+        "guide": "Kết bài tổng hợp trực tiếp hai giải pháp đã nêu (giới hạn kỹ thuật rõ ràng và phương pháp giảng dạy tương tác có định hướng) để khẳng định cách sử dụng công nghệ hiệu quả cho học sinh nhỏ tuổi, không thêm ý mới."
+      }
+    ],
+    "usedModel": "gemini-4-hydrogen"
+  },
+  {
+    "prompt": "As parts of education, students should spend a period of time living in another country to learn its language and culture. To what extent do you agree or disagree with this viewpoint?",
+    "type": "Opinion",
+    "vocabulary": [
+      {
+        "phrase": "language immersion",
+        "meaning": "hòa mình vào môi trường ngôn ngữ",
+        "example": "Daily errands provide language immersion beyond the classroom."
+      },
+      {
+        "phrase": "interpret social cues",
+        "meaning": "hiểu tín hiệu xã hội",
+        "example": "Living with a host family helps learners interpret social cues during meals."
+      },
+      {
+        "phrase": "spontaneous speech",
+        "meaning": "lời nói tự phát",
+        "example": "Unexpected questions at local markets encourage spontaneous speech rather than memorised replies."
+      },
+      {
+        "phrase": "challenge stereotypes",
+        "meaning": "phá bỏ định kiến",
+        "example": "Friendships with local residents can challenge stereotypes found in textbooks."
+      },
+      {
+        "phrase": "prohibitive costs",
+        "meaning": "chi phí vượt khả năng",
+        "example": "Even short exchanges involve prohibitive costs for families on low incomes."
+      },
+      {
+        "phrase": "family commitments",
+        "meaning": "trách nhiệm gia đình",
+        "example": "Students with family commitments may struggle to spend a semester overseas."
+      },
+      {
+        "phrase": "language barriers",
+        "meaning": "rào cản ngôn ngữ",
+        "example": "Severe language barriers can drive beginners into isolated groups of compatriots."
+      },
+      {
+        "phrase": "virtual exchanges",
+        "meaning": "trao đổi trực tuyến",
+        "example": "Weekly virtual exchanges let students practise with overseas partners at little cost."
+      },
+      {
+        "phrase": "cultural awareness",
+        "meaning": "nhận thức văn hóa",
+        "example": "Discussing local customs with residents develops cultural awareness."
+      },
+      {
+        "phrase": "conversational fluency",
+        "meaning": "khả năng giao tiếp trôi chảy",
+        "example": "Frequent informal practice builds conversational fluency over time."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Benefits of immersion",
+        "ideas": [
+          {
+            "point": "Daily errands provide language immersion beyond the classroom.",
+            "vocab": "language immersion · hòa mình vào môi trường ngôn ngữ"
+          },
+          {
+            "point": "Living with a host family helps learners interpret social cues during meals.",
+            "vocab": "interpret social cues · hiểu tín hiệu xã hội"
+          },
+          {
+            "point": "Unexpected questions at local markets encourage spontaneous speech rather than memorised replies.",
+            "vocab": "spontaneous speech · lời nói tự phát"
+          },
+          {
+            "point": "Friendships with local residents can challenge stereotypes found in textbooks.",
+            "vocab": "challenge stereotypes · phá bỏ định kiến"
+          }
+        ]
+      },
+      {
+        "heading": "Limits and alternatives",
+        "ideas": [
+          {
+            "point": "Even short exchanges involve prohibitive costs for families on low incomes.",
+            "vocab": "prohibitive costs · chi phí vượt khả năng"
+          },
+          {
+            "point": "Students with family commitments may struggle to spend a semester overseas.",
+            "vocab": "family commitments · trách nhiệm gia đình"
+          },
+          {
+            "point": "Severe language barriers can drive beginners into isolated groups of compatriots.",
+            "vocab": "language barriers · rào cản ngôn ngữ"
+          },
+          {
+            "point": "Weekly virtual exchanges let students practise with overseas partners at little cost.",
+            "vocab": "virtual exchanges · trao đổi trực tuyến"
+          }
+        ]
+      }
+    ],
+    "signal": "“To what extent” hỏi liệu sinh viên có nên sống ở nước ngoài một thời gian. Dùng “a period of residence abroad” thay cho “living in another country”.",
+    "outline": [
+      {
+        "starter": "A period of residence abroad can deepen cultural understanding, but it should be an option rather than a requirement.",
+        "guide": "“To what extent” hỏi liệu sinh viên có nên sống ở nước ngoài một thời gian. Dùng “a period of residence abroad” thay cho “living in another country”."
+      },
+      {
+        "starter": "Daily interactions abroad give learners a reason to adapt their language to unfamiliar situations.",
+        "guide": "Khi thuê nhà, sinh viên phải hỏi lại điều khoản chưa rõ và chọn cách nói lịch sự với chủ nhà. Phản hồi trực tiếp giúp họ dùng ngôn ngữ phù hợp hoàn cảnh."
+      },
+      {
+        "starter": "Requiring every student to travel would exclude some of those most eager to learn.",
+        "guide": "So sánh tiền thuê nhà ở nước ngoài với một chương trình trao đổi trực tuyến. Sinh viên ít tiền vẫn có thể luyện giao tiếp hằng tuần với bạn bản xứ."
+      },
+      {
+        "starter": "Institutions should fund overseas placements while providing meaningful alternatives at home.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Some people believe that the qualities (e.g., creativity, adaptability, leadership) needed to become successful in today’s world cannot be learned at a university or other academic institutions. To what extent do you agree or disagree?",
+    "type": "Opinion",
+    "vocabulary": [
+      {
+        "phrase": "delegate tasks",
+        "meaning": "phân công công việc",
+        "example": "Rotating team leaders learn to delegate tasks according to individual strengths."
+      },
+      {
+        "phrase": "open-ended problems",
+        "meaning": "vấn đề có nhiều hướng giải",
+        "example": "Design courses encourage creativity by setting open-ended problems."
+      },
+      {
+        "phrase": "adapt to change",
+        "meaning": "thích nghi với thay đổi",
+        "example": "Revised project requirements teach students to adapt to change."
+      },
+      {
+        "phrase": "constructive feedback",
+        "meaning": "phản hồi mang tính xây dựng",
+        "example": "Students can improve their leadership through constructive feedback from teammates."
+      },
+      {
+        "phrase": "commercial pressures",
+        "meaning": "áp lực kinh doanh",
+        "example": "Classroom simulations rarely reproduce the commercial pressures faced by entrepreneurs."
+      },
+      {
+        "phrase": "resolve conflicts",
+        "meaning": "giải quyết xung đột",
+        "example": "Interns learn to resolve conflicts when colleagues disagree over priorities."
+      },
+      {
+        "phrase": "take responsibility",
+        "meaning": "chịu trách nhiệm",
+        "example": "Managing real budgets forces graduates to take responsibility for costly decisions."
+      },
+      {
+        "phrase": "industry partnerships",
+        "meaning": "hợp tác với doanh nghiệp",
+        "example": "Universities can use industry partnerships to expose students to demanding clients."
+      },
+      {
+        "phrase": "transferable skills",
+        "meaning": "kỹ năng có thể áp dụng ở nhiều nơi",
+        "example": "Student societies help members acquire transferable skills through event planning."
+      },
+      {
+        "phrase": "exercise initiative",
+        "meaning": "chủ động hành động",
+        "example": "Independent research requires students to exercise initiative when experiments fail."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Skills developed at university",
+        "ideas": [
+          {
+            "point": "Rotating team leaders learn to delegate tasks according to individual strengths.",
+            "vocab": "delegate tasks · phân công công việc"
+          },
+          {
+            "point": "Design courses encourage creativity by setting open-ended problems.",
+            "vocab": "open-ended problems · vấn đề có nhiều hướng giải"
+          },
+          {
+            "point": "Revised project requirements teach students to adapt to change.",
+            "vocab": "adapt to change · thích nghi với thay đổi"
+          },
+          {
+            "point": "Students can improve their leadership through constructive feedback from teammates.",
+            "vocab": "constructive feedback · phản hồi mang tính xây dựng"
+          }
+        ]
+      },
+      {
+        "heading": "What experience adds",
+        "ideas": [
+          {
+            "point": "Classroom simulations rarely reproduce the commercial pressures faced by entrepreneurs.",
+            "vocab": "commercial pressures · áp lực kinh doanh"
+          },
+          {
+            "point": "Interns learn to resolve conflicts when colleagues disagree over priorities.",
+            "vocab": "resolve conflicts · giải quyết xung đột"
+          },
+          {
+            "point": "Managing real budgets forces graduates to take responsibility for costly decisions.",
+            "vocab": "take responsibility · chịu trách nhiệm"
+          },
+          {
+            "point": "Universities can use industry partnerships to expose students to demanding clients.",
+            "vocab": "industry partnerships · hợp tác với doanh nghiệp"
+          }
+        ]
+      }
+    ],
+    "signal": "“Cannot be learned” là phủ định tuyệt đối. Chỉ cần chứng minh trường có thể rèn các phẩm chất này, dù kinh nghiệm thực tế vẫn quan trọng.",
+    "outline": [
+      {
+        "starter": "I disagree that academic institutions cannot foster creativity, adaptability and leadership.",
+        "guide": "“Cannot be learned” là phủ định tuyệt đối. Chỉ cần chứng minh trường có thể rèn các phẩm chất này, dù kinh nghiệm thực tế vẫn quan trọng."
+      },
+      {
+        "starter": "Well-designed group projects allow students to practise leadership under changing conditions.",
+        "guide": "Trưởng nhóm phải phân công lại khi một thành viên nghỉ. Phản hồi từ các bạn cho thấy cách điều phối nào hiệu quả và giúp người học điều chỉnh."
+      },
+      {
+        "starter": "Real workplaces test those abilities more severely, but universities can narrow the gap.",
+        "guide": "Hợp đồng thật tạo áp lực mà điểm số khó tái hiện. Nêu ví dụ studio thiết kế làm việc với khách hàng địa phương để cho thấy trường vẫn tạo được trải nghiệm thực."
+      },
+      {
+        "starter": "Experience refines these qualities, but universities can lay the foundations for all three.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "With the growing population worldwide, some people believe that industrial food production is necessary even though it harms health and the environment. To what extent do you agree or disagree?",
+    "type": "Opinion",
+    "vocabulary": [
+      {
+        "phrase": "economies of scale",
+        "meaning": "lợi thế kinh tế theo quy mô",
+        "example": "Large mills achieve economies of scale by sharing equipment across many production lines."
+      },
+      {
+        "phrase": "stable food supply",
+        "meaning": "nguồn cung thực phẩm ổn định",
+        "example": "Refrigerated warehouses maintain a stable food supply during poor harvests."
+      },
+      {
+        "phrase": "reduce post-harvest losses",
+        "meaning": "giảm hao hụt sau thu hoạch",
+        "example": "Rapid freezing can reduce post-harvest losses when farmers produce surplus vegetables."
+      },
+      {
+        "phrase": "affordable staples",
+        "meaning": "lương thực cơ bản vừa túi tiền",
+        "example": "Efficient distribution delivers affordable staples to low-income urban households."
+      },
+      {
+        "phrase": "agricultural runoff",
+        "meaning": "nước chảy tràn từ ruộng",
+        "example": "Vegetated buffer strips reduce agricultural runoff entering nearby rivers."
+      },
+      {
+        "phrase": "excessive sodium intake",
+        "meaning": "lượng natri tiêu thụ quá mức",
+        "example": "Reformulating canned foods can prevent excessive sodium intake among regular consumers."
+      },
+      {
+        "phrase": "soil degradation",
+        "meaning": "suy thoái đất",
+        "example": "Rotating crops can limit soil degradation on intensive farms."
+      },
+      {
+        "phrase": "enforce safety standards",
+        "meaning": "thực thi tiêu chuẩn an toàn",
+        "example": "Regular inspections help authorities enforce safety standards in processing plants."
+      },
+      {
+        "phrase": "nutrient-rich foods",
+        "meaning": "thực phẩm giàu dinh dưỡng",
+        "example": "Factories can preserve nutrient-rich foods without adding sugar."
+      },
+      {
+        "phrase": "intensive farming",
+        "meaning": "canh tác thâm canh",
+        "example": "Poorly managed intensive farming can put pressure on water supplies."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Why scale matters",
+        "ideas": [
+          {
+            "point": "Large mills achieve economies of scale by sharing equipment across many production lines.",
+            "vocab": "economies of scale · lợi thế kinh tế theo quy mô"
+          },
+          {
+            "point": "Refrigerated warehouses maintain a stable food supply during poor harvests.",
+            "vocab": "stable food supply · nguồn cung thực phẩm ổn định"
+          },
+          {
+            "point": "Rapid freezing can reduce post-harvest losses when farmers produce surplus vegetables.",
+            "vocab": "reduce post-harvest losses · giảm hao hụt sau thu hoạch"
+          },
+          {
+            "point": "Efficient distribution delivers affordable staples to low-income urban households.",
+            "vocab": "affordable staples · lương thực cơ bản vừa túi tiền"
+          }
+        ]
+      },
+      {
+        "heading": "Reducing the damage",
+        "ideas": [
+          {
+            "point": "Vegetated buffer strips reduce agricultural runoff entering nearby rivers.",
+            "vocab": "agricultural runoff · nước chảy tràn từ ruộng"
+          },
+          {
+            "point": "Reformulating canned foods can prevent excessive sodium intake among regular consumers.",
+            "vocab": "excessive sodium intake · lượng natri tiêu thụ quá mức"
+          },
+          {
+            "point": "Rotating crops can limit soil degradation on intensive farms.",
+            "vocab": "soil degradation · suy thoái đất"
+          },
+          {
+            "point": "Regular inspections help authorities enforce safety standards in processing plants.",
+            "vocab": "enforce safety standards · thực thi tiêu chuẩn an toàn"
+          }
+        ]
+      }
+    ],
+    "signal": "“Necessary even though” yêu cầu đánh giá tính cần thiết dù có tác hại. Phân biệt quy mô sản xuất với mức độ chế biến thực phẩm.",
+    "outline": [
+      {
+        "starter": "Large-scale production remains necessary to feed growing cities, but its health and environmental costs are not inevitable.",
+        "guide": "“Necessary even though” yêu cầu đánh giá tính cần thiết dù có tác hại. Phân biệt quy mô sản xuất với mức độ chế biến thực phẩm."
+      },
+      {
+        "starter": "Industrial facilities can supply affordable staples to urban populations throughout the year.",
+        "guide": "Một cơ sở cấp đông mua rau khi thu hoạch rộ, bảo quản và phân phối vào mùa thiếu hàng. Nhờ vậy nguồn cung ổn định mà giá ít tăng đột biến."
+      },
+      {
+        "starter": "Keeping production at scale need not mean tolerating excessive pollution or unhealthy ingredients.",
+        "guide": "Đưa hai ví dụ có cơ chế rõ ràng. Xử lý nước thải giảm ô nhiễm sông, còn giới hạn muối trong đồ hộp giảm lượng natri hấp thụ mà vẫn giữ năng suất."
+      },
+      {
+        "starter": "Large-scale food systems should be retained under enforceable environmental and nutritional standards.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "How does cyberbullying impact teenage internet users? Write a problem-solution essay on cyberbullying.",
+    "type": "Problem & Solution",
+    "vocabulary": [
+      {
+        "phrase": "persistent harassment",
+        "meaning": "quấy rối dai dẳng",
+        "example": "Group chats can expose teenagers to persistent harassment after school."
+      },
+      {
+        "phrase": "disrupt sleep",
+        "meaning": "làm gián đoạn giấc ngủ",
+        "example": "Late-night threats can disrupt sleep and impair concentration the next day."
+      },
+      {
+        "phrase": "social withdrawal",
+        "meaning": "thu mình khỏi xã hội",
+        "example": "Public humiliation may cause social withdrawal even among previously confident teenagers."
+      },
+      {
+        "phrase": "school attendance",
+        "meaning": "việc đi học đều đặn",
+        "example": "Fear of encountering online bullies can reduce school attendance."
+      },
+      {
+        "phrase": "block abusive accounts",
+        "meaning": "chặn tài khoản lăng mạ",
+        "example": "Platforms should let teenagers block abusive accounts without notifying the aggressor."
+      },
+      {
+        "phrase": "preserve evidence",
+        "meaning": "lưu giữ bằng chứng",
+        "example": "Screenshots help victims preserve evidence before harmful posts disappear."
+      },
+      {
+        "phrase": "confidential reporting",
+        "meaning": "báo cáo bảo mật danh tính",
+        "example": "Schools can offer confidential reporting to students who fear retaliation."
+      },
+      {
+        "phrase": "peer intervention",
+        "meaning": "sự can thiệp của bạn bè",
+        "example": "Training classmates in peer intervention can prevent rumours from spreading."
+      },
+      {
+        "phrase": "emotional distress",
+        "meaning": "đau khổ về tinh thần",
+        "example": "Counsellors can identify signs of emotional distress during private meetings."
+      },
+      {
+        "phrase": "digital citizenship",
+        "meaning": "ứng xử có trách nhiệm trên mạng",
+        "example": "Lessons on digital citizenship teach students to respect others online."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Effects on teenagers",
+        "ideas": [
+          {
+            "point": "Group chats can expose teenagers to persistent harassment after school.",
+            "vocab": "persistent harassment · quấy rối dai dẳng"
+          },
+          {
+            "point": "Late-night threats can disrupt sleep and impair concentration the next day.",
+            "vocab": "disrupt sleep · làm gián đoạn giấc ngủ"
+          },
+          {
+            "point": "Public humiliation may cause social withdrawal even among previously confident teenagers.",
+            "vocab": "social withdrawal · thu mình khỏi xã hội"
+          },
+          {
+            "point": "Fear of encountering online bullies can reduce school attendance.",
+            "vocab": "school attendance · việc đi học đều đặn"
+          }
+        ]
+      },
+      {
+        "heading": "Targeted responses",
+        "ideas": [
+          {
+            "point": "Platforms should let teenagers block abusive accounts without notifying the aggressor.",
+            "vocab": "block abusive accounts · chặn tài khoản lăng mạ"
+          },
+          {
+            "point": "Screenshots help victims preserve evidence before harmful posts disappear.",
+            "vocab": "preserve evidence · lưu giữ bằng chứng"
+          },
+          {
+            "point": "Schools can offer confidential reporting to students who fear retaliation.",
+            "vocab": "confidential reporting · báo cáo bảo mật danh tính"
+          },
+          {
+            "point": "Training classmates in peer intervention can prevent rumours from spreading.",
+            "vocab": "peer intervention · sự can thiệp của bạn bè"
+          }
+        ]
+      }
+    ],
+    "signal": "“How does … impact” yêu cầu nêu hậu quả. “Problem-solution” còn yêu cầu giải pháp tương ứng, không chỉ phân tích nguyên nhân.",
+    "outline": [
+      {
+        "starter": "Cyberbullying can disrupt teenagers’ sleep and social lives, so both platforms and schools need to intervene.",
+        "guide": "“How does … impact” yêu cầu nêu hậu quả. “Problem-solution” còn yêu cầu giải pháp tương ứng, không chỉ phân tích nguyên nhân."
+      },
+      {
+        "starter": "Online harassment follows victims home and deprives them of a safe place to recover.",
+        "guide": "Tin nhắn sỉ nhục trong nhóm lớp khiến học sinh liên tục kiểm tra điện thoại ban đêm. Thiếu ngủ làm giảm tập trung và nỗi sợ gặp bạn khiến các em né trường."
+      },
+      {
+        "starter": "An effective response must stop the abuse and help victims return to ordinary routines.",
+        "guide": "Nền tảng cho phép chặn và lưu bằng chứng ngay. Cố vấn học đường tiếp nhận báo cáo kín, phối hợp giáo viên để ngăn trả đũa khi học sinh quay lại lớp."
+      },
+      {
+        "starter": "Fast reporting and confidential support can address both repeated exposure and its lasting effects.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Prisons: Rehabilitation or Punishment? In your essay, consider both sides of the argument, and state your own position clearly.",
+    "type": "Discussion",
+    "vocabulary": [
+      {
+        "phrase": "proportionate punishment",
+        "meaning": "hình phạt tương xứng",
+        "example": "Victims may see proportionate punishment as recognition of the harm suffered."
+      },
+      {
+        "phrase": "protect the public",
+        "meaning": "bảo vệ cộng đồng",
+        "example": "Detaining violent offenders can protect the public from immediate threats."
+      },
+      {
+        "phrase": "deter potential offenders",
+        "meaning": "răn đe người có ý định phạm tội",
+        "example": "Predictable sanctions may deter potential offenders who weigh the consequences."
+      },
+      {
+        "phrase": "uphold public trust",
+        "meaning": "duy trì niềm tin công chúng",
+        "example": "Consistent sentencing can uphold public trust in the justice system."
+      },
+      {
+        "phrase": "vocational training",
+        "meaning": "đào tạo nghề",
+        "example": "Prisons can offer vocational training to inmates with few qualifications."
+      },
+      {
+        "phrase": "address substance dependence",
+        "meaning": "xử lý tình trạng lệ thuộc chất gây nghiện",
+        "example": "Treatment programmes can address substance dependence linked to repeated theft."
+      },
+      {
+        "phrase": "secure stable employment",
+        "meaning": "tìm được việc làm ổn định",
+        "example": "Recognised qualifications help former prisoners secure stable employment after release."
+      },
+      {
+        "phrase": "family ties",
+        "meaning": "quan hệ gia đình",
+        "example": "Regular visits preserve family ties that support reintegration."
+      },
+      {
+        "phrase": "reduce reoffending",
+        "meaning": "giảm tái phạm",
+        "example": "Housing assistance may reduce reoffending among people leaving prison."
+      },
+      {
+        "phrase": "custodial sentences",
+        "meaning": "án phạt tù",
+        "example": "Long custodial sentences can weaken ties with employers."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "The case for punishment",
+        "ideas": [
+          {
+            "point": "Victims may see proportionate punishment as recognition of the harm suffered.",
+            "vocab": "proportionate punishment · hình phạt tương xứng"
+          },
+          {
+            "point": "Detaining violent offenders can protect the public from immediate threats.",
+            "vocab": "protect the public · bảo vệ cộng đồng"
+          },
+          {
+            "point": "Predictable sanctions may deter potential offenders who weigh the consequences.",
+            "vocab": "deter potential offenders · răn đe người có ý định phạm tội"
+          },
+          {
+            "point": "Consistent sentencing can uphold public trust in the justice system.",
+            "vocab": "uphold public trust · duy trì niềm tin công chúng"
+          }
+        ]
+      },
+      {
+        "heading": "The case for rehabilitation",
+        "ideas": [
+          {
+            "point": "Prisons can offer vocational training to inmates with few qualifications.",
+            "vocab": "vocational training · đào tạo nghề"
+          },
+          {
+            "point": "Treatment programmes can address substance dependence linked to repeated theft.",
+            "vocab": "address substance dependence · xử lý tình trạng lệ thuộc chất gây nghiện"
+          },
+          {
+            "point": "Recognised qualifications help former prisoners secure stable employment after release.",
+            "vocab": "secure stable employment · tìm được việc làm ổn định"
+          },
+          {
+            "point": "Regular visits preserve family ties that support reintegration.",
+            "vocab": "family ties · quan hệ gia đình"
+          }
+        ]
+      }
+    ],
+    "signal": "“Consider both sides” yêu cầu lý giải hai mục tiêu của nhà tù. Sau đó chọn mục tiêu ưu tiên và nêu giới hạn của nó.",
+    "outline": [
+      {
+        "starter": "Prisons must impose meaningful penalties, but rehabilitation should guide how inmates spend their sentences.",
+        "guide": "“Consider both sides” yêu cầu lý giải hai mục tiêu của nhà tù. Sau đó chọn mục tiêu ưu tiên và nêu giới hạn của nó."
+      },
+      {
+        "starter": "Proportionate punishment recognises the harm done to victims and protects the public.",
+        "guide": "Với tội bạo lực nghiêm trọng, hạn chế tự do tạm thời ngăn hành vi gây hại tiếp diễn. Giải thích vì sao hình phạt phải tương xứng thay vì chỉ kéo dài án."
+      },
+      {
+        "starter": "Rehabilitation offers protection beyond the date of release.",
+        "guide": "Một người học nghề điện trong tù có thể xin việc hợp pháp sau khi ra tù. Nguồn thu ổn định giảm động cơ trộm cắp, điều mà giam giữ đơn thuần khó làm được."
+      },
+      {
+        "starter": "A fair sentence establishes accountability, while rehabilitation makes communities safer in the long run.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "In some areas in Vietnam, as well as in many countries around the world, people are having to deal with water shortage. Present what effects water shortage might have on people and their lives.",
+    "type": "Problem & Solution",
+    "vocabulary": [
+      {
+        "phrase": "safe drinking water",
+        "meaning": "nước uống an toàn",
+        "example": "Families without safe drinking water may resort to contaminated wells."
+      },
+      {
+        "phrase": "poor sanitation",
+        "meaning": "điều kiện vệ sinh kém",
+        "example": "Limited water for cleaning can lead to poor sanitation in crowded homes."
+      },
+      {
+        "phrase": "waterborne diseases",
+        "meaning": "bệnh lây qua đường nước",
+        "example": "Untreated river water can expose children to waterborne diseases."
+      },
+      {
+        "phrase": "physical strain",
+        "meaning": "gánh nặng thể chất",
+        "example": "Carrying heavy containers causes physical strain for elderly residents."
+      },
+      {
+        "phrase": "lost working hours",
+        "meaning": "thời gian làm việc bị mất",
+        "example": "Long queues at public taps translate into lost working hours."
+      },
+      {
+        "phrase": "crop yields",
+        "meaning": "năng suất cây trồng",
+        "example": "Insufficient irrigation lowers crop yields and reduces farmers’ earnings."
+      },
+      {
+        "phrase": "household budgets",
+        "meaning": "ngân sách gia đình",
+        "example": "Buying bottled water puts pressure on household budgets."
+      },
+      {
+        "phrase": "miss lessons",
+        "meaning": "bỏ lỡ buổi học",
+        "example": "Children who fetch water may miss lessons during droughts."
+      },
+      {
+        "phrase": "prolonged drought",
+        "meaning": "hạn hán kéo dài",
+        "example": "A prolonged drought can leave village reservoirs almost empty."
+      },
+      {
+        "phrase": "meet basic needs",
+        "meaning": "đáp ứng nhu cầu cơ bản",
+        "example": "Residents struggle to meet basic needs when wells run dry."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Health and daily routines",
+        "ideas": [
+          {
+            "point": "Families without safe drinking water may resort to contaminated wells.",
+            "vocab": "safe drinking water · nước uống an toàn"
+          },
+          {
+            "point": "Limited water for cleaning can lead to poor sanitation in crowded homes.",
+            "vocab": "poor sanitation · điều kiện vệ sinh kém"
+          },
+          {
+            "point": "Untreated river water can expose children to waterborne diseases.",
+            "vocab": "waterborne diseases · bệnh lây qua đường nước"
+          },
+          {
+            "point": "Carrying heavy containers causes physical strain for elderly residents.",
+            "vocab": "physical strain · gánh nặng thể chất"
+          }
+        ]
+      },
+      {
+        "heading": "Income and education",
+        "ideas": [
+          {
+            "point": "Long queues at public taps translate into lost working hours.",
+            "vocab": "lost working hours · thời gian làm việc bị mất"
+          },
+          {
+            "point": "Insufficient irrigation lowers crop yields and reduces farmers’ earnings.",
+            "vocab": "crop yields · năng suất cây trồng"
+          },
+          {
+            "point": "Buying bottled water puts pressure on household budgets.",
+            "vocab": "household budgets · ngân sách gia đình"
+          },
+          {
+            "point": "Children who fetch water may miss lessons during droughts.",
+            "vocab": "miss lessons · bỏ lỡ buổi học"
+          }
+        ]
+      }
+    ],
+    "signal": "“Present what effects” chỉ hỏi hậu quả của thiếu nước. Đây là bài phân tích tác động, không cần một đoạn giải pháp dù được xếp gần nhóm vấn đề.",
+    "outline": [
+      {
+        "starter": "Water scarcity affects households directly through poor sanitation and indirectly through lost income and schooling.",
+        "guide": "“Present what effects” chỉ hỏi hậu quả của thiếu nước. Đây là bài phân tích tác động, không cần một đoạn giải pháp dù được xếp gần nhóm vấn đề."
+      },
+      {
+        "starter": "When clean water is scarce, families must ration even basic hygiene.",
+        "guide": "Một gia đình ưu tiên nước uống nên bớt rửa tay và dùng nước chưa xử lý để nấu ăn. Nối nguy cơ nhiễm bệnh với chi phí khám chữa."
+      },
+      {
+        "starter": "The time and money spent obtaining water also reduce opportunities to work and study.",
+        "guide": "Ở vùng hạn hán, người lớn mất giờ làm để chở nước, trẻ đi lấy nước trước giờ học có thể đến muộn. Hai ví dụ cho thấy tác động kéo dài ngoài sức khỏe."
+      },
+      {
+        "starter": "Water shortages therefore threaten both immediate well-being and households’ longer-term prospects.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Write an argumentative essay to express your view whether the main focus of prisons should be punishment or rehabilitation.",
+    "type": "Opinion",
+    "vocabulary": [
+      {
+        "phrase": "break the cycle of crime",
+        "meaning": "phá vòng luẩn quẩn phạm tội",
+        "example": "Literacy courses can help prisoners break the cycle of crime by improving job prospects."
+      },
+      {
+        "phrase": "behavioural therapy",
+        "meaning": "liệu pháp hành vi",
+        "example": "Targeted behavioural therapy can help inmates manage impulsive reactions."
+      },
+      {
+        "phrase": "reintegration into society",
+        "meaning": "tái hòa nhập xã hội",
+        "example": "Supervised work placements ease prisoners’ reintegration into society."
+      },
+      {
+        "phrase": "post-release support",
+        "meaning": "hỗ trợ sau khi mãn hạn",
+        "example": "Consistent post-release support reduces the risk of homelessness."
+      },
+      {
+        "phrase": "loss of liberty",
+        "meaning": "sự mất tự do",
+        "example": "The loss of liberty itself constitutes a substantial penalty."
+      },
+      {
+        "phrase": "victim awareness",
+        "meaning": "nhận thức về tổn hại cho nạn nhân",
+        "example": "Courses promoting victim awareness challenge attempts to minimise harm."
+      },
+      {
+        "phrase": "accept responsibility",
+        "meaning": "nhận trách nhiệm",
+        "example": "Restorative programmes encourage offenders to accept responsibility for their actions."
+      },
+      {
+        "phrase": "public safety",
+        "meaning": "an toàn công cộng",
+        "example": "Reducing repeat offences protects public safety beyond the prison gates."
+      },
+      {
+        "phrase": "law-abiding citizens",
+        "meaning": "công dân tuân thủ pháp luật",
+        "example": "Former inmates need opportunities to become law-abiding citizens."
+      },
+      {
+        "phrase": "punitive measures",
+        "meaning": "biện pháp trừng phạt",
+        "example": "Strictly punitive measures rarely teach practical skills for employment."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Reasons to prioritise reform",
+        "ideas": [
+          {
+            "point": "Literacy courses can help prisoners break the cycle of crime by improving job prospects.",
+            "vocab": "break the cycle of crime · phá vòng luẩn quẩn phạm tội"
+          },
+          {
+            "point": "Targeted behavioural therapy can help inmates manage impulsive reactions.",
+            "vocab": "behavioural therapy · liệu pháp hành vi"
+          },
+          {
+            "point": "Supervised work placements ease prisoners’ reintegration into society.",
+            "vocab": "reintegration into society · tái hòa nhập xã hội"
+          },
+          {
+            "point": "Consistent post-release support reduces the risk of homelessness.",
+            "vocab": "post-release support · hỗ trợ sau khi mãn hạn"
+          }
+        ]
+      },
+      {
+        "heading": "Objections and replies",
+        "ideas": [
+          {
+            "point": "The loss of liberty itself constitutes a substantial penalty.",
+            "vocab": "loss of liberty · sự mất tự do"
+          },
+          {
+            "point": "Courses promoting victim awareness challenge attempts to minimise harm.",
+            "vocab": "victim awareness · nhận thức về tổn hại cho nạn nhân"
+          },
+          {
+            "point": "Restorative programmes encourage offenders to accept responsibility for their actions.",
+            "vocab": "accept responsibility · nhận trách nhiệm"
+          },
+          {
+            "point": "Reducing repeat offences protects public safety beyond the prison gates.",
+            "vocab": "public safety · an toàn công cộng"
+          }
+        ]
+      }
+    ],
+    "signal": "“Express your view” yêu cầu bảo vệ một lập trường. Khác đề thảo luận hai phía, ở đây cả hai đoạn đều cần củng cố lựa chọn của bạn.",
+    "outline": [
+      {
+        "starter": "I believe rehabilitation should be the main purpose of prison because most inmates eventually return to society.",
+        "guide": "“Express your view” yêu cầu bảo vệ một lập trường. Khác đề thảo luận hai phía, ở đây cả hai đoạn đều cần củng cố lựa chọn của bạn."
+      },
+      {
+        "starter": "Prison programmes can change the circumstances that make further crime likely.",
+        "guide": "Dùng trường hợp người phạm tội chưa biết đọc. Lớp xóa mù chữ giúp họ hiểu hướng dẫn công việc, mở rộng cơ hội kiếm sống khi mãn hạn."
+      },
+      {
+        "starter": "Prioritising reform does not excuse the original offence.",
+        "guide": "Phản biện ý kiến cho rằng học nghề là quá nhẹ. Bản án đã tước tự do, còn chương trình phục hồi buộc người phạm tội nhìn nhận thiệt hại và thay đổi hành vi."
+      },
+      {
+        "starter": "Prison should use the time imposed as punishment to prepare offenders for a law-abiding life.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "What are the differences between writing in secondary school and academic writing in higher education? Which differences are most challenging for students during their first year of college or university?",
+    "type": "Two-part Question",
+    "vocabulary": [
+      {
+        "phrase": "prescribed texts",
+        "meaning": "văn bản bắt buộc",
+        "example": "School essays often centre on prescribed texts selected by teachers."
+      },
+      {
+        "phrase": "independent research",
+        "meaning": "nghiên cứu độc lập",
+        "example": "Many university assignments require independent research beyond the reading list."
+      },
+      {
+        "phrase": "academic conventions",
+        "meaning": "quy ước học thuật",
+        "example": "Undergraduates must follow academic conventions that vary across disciplines."
+      },
+      {
+        "phrase": "evidence-based arguments",
+        "meaning": "lập luận dựa trên bằng chứng",
+        "example": "University tutors expect evidence-based arguments rather than unsupported personal impressions."
+      },
+      {
+        "phrase": "assess credibility",
+        "meaning": "đánh giá độ tin cậy",
+        "example": "Beginners may struggle to assess credibility when websites contradict journal articles."
+      },
+      {
+        "phrase": "synthesise evidence",
+        "meaning": "tổng hợp bằng chứng",
+        "example": "Students must synthesise evidence rather than summarise each paper separately."
+      },
+      {
+        "phrase": "paraphrase accurately",
+        "meaning": "diễn đạt lại chính xác",
+        "example": "Unfamiliar terminology makes it difficult to paraphrase accurately without changing meaning."
+      },
+      {
+        "phrase": "maintain an academic voice",
+        "meaning": "duy trì giọng văn học thuật",
+        "example": "Excessive quotation makes it difficult to maintain an academic voice."
+      },
+      {
+        "phrase": "conflicting findings",
+        "meaning": "kết quả trái ngược",
+        "example": "Different research methods can explain conflicting findings across studies."
+      },
+      {
+        "phrase": "acknowledge sources",
+        "meaning": "ghi nhận nguồn tài liệu",
+        "example": "Writers must acknowledge sources even when using their own words."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Changes in writing expectations",
+        "ideas": [
+          {
+            "point": "School essays often centre on prescribed texts selected by teachers.",
+            "vocab": "prescribed texts · văn bản bắt buộc"
+          },
+          {
+            "point": "Many university assignments require independent research beyond the reading list.",
+            "vocab": "independent research · nghiên cứu độc lập"
+          },
+          {
+            "point": "Undergraduates must follow academic conventions that vary across disciplines.",
+            "vocab": "academic conventions · quy ước học thuật"
+          },
+          {
+            "point": "University tutors expect evidence-based arguments rather than unsupported personal impressions.",
+            "vocab": "evidence-based arguments · lập luận dựa trên bằng chứng"
+          }
+        ]
+      },
+      {
+        "heading": "First-year challenges",
+        "ideas": [
+          {
+            "point": "Beginners may struggle to assess credibility when websites contradict journal articles.",
+            "vocab": "assess credibility · đánh giá độ tin cậy"
+          },
+          {
+            "point": "Students must synthesise evidence rather than summarise each paper separately.",
+            "vocab": "synthesise evidence · tổng hợp bằng chứng"
+          },
+          {
+            "point": "Unfamiliar terminology makes it difficult to paraphrase accurately without changing meaning.",
+            "vocab": "paraphrase accurately · diễn đạt lại chính xác"
+          },
+          {
+            "point": "Excessive quotation makes it difficult to maintain an academic voice.",
+            "vocab": "maintain an academic voice · duy trì giọng văn học thuật"
+          }
+        ]
+      }
+    ],
+    "signal": "“What are the differences” cần đối chiếu trực tiếp hai cấp học. “Which … most challenging” yêu cầu chọn điểm khó nhất và giải thích vì sao.",
+    "outline": [
+      {
+        "starter": "University writing often demands greater independence than school essays, especially when students must reconcile competing sources.",
+        "guide": "“What are the differences” cần đối chiếu trực tiếp hai cấp học. “Which … most challenging” yêu cầu chọn điểm khó nhất và giải thích vì sao."
+      },
+      {
+        "starter": "At school, students may respond to a set text, whereas undergraduates often have to locate and evaluate evidence themselves.",
+        "guide": "So sánh phân tích một truyện theo câu hỏi gợi sẵn với tự tìm nghiên cứu cho bài luận. Nêu thay đổi về phạm vi đọc và trách nhiệm kiểm chứng."
+      },
+      {
+        "starter": "For first-year students, combining sources into an argument is often harder than learning citation rules.",
+        "guide": "Hai nghiên cứu kết luận khác nhau vì mẫu khảo sát khác nhau. Người mới dễ tóm tắt lần lượt thay vì so sánh phương pháp rồi bảo vệ kết luận riêng."
+      },
+      {
+        "starter": "The greatest adjustment is moving from reporting what others say to judging how their evidence supports a claim.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Should first-year academic writing courses be compulsory for all students—not just for international students or those whose first language is not English? In your essay, consider both sides of the argument, and state your own position clearly.",
+    "type": "Discussion",
+    "signal": "Cụm từ quyết định là \"consider both sides of the argument, and state your own position clearly\". Đây là dạng bài Discussion (thảo luận hai mặt) yêu cầu thí sinh phân tích cả hai luồng ý kiến (nên hay không nên bắt buộc tất cả sinh viên năm nhất học viết học thuật, bất kể tiếng mẹ đẻ) và nêu rõ quan điểm cá nhân.",
+    "directions": [
+      {
+        "heading": "Arguments for making first-year academic writing courses compulsory for all students",
+        "ideas": [
+          {
+            "point": "Native speakers often lack formal academic conventions, such as proper citation styles and objective tone, which high schools rarely teach thoroughly.",
+            "vocab": "formal academic conventions (các quy chuẩn học thuật chính thống)"
+          },
+          {
+            "point": "Standardizing writing instruction ensures all freshmen meet the same baseline before tackling complex, discipline-specific research papers.",
+            "vocab": "discipline-specific research papers (bài nghiên cứu chuyên ngành)"
+          },
+          {
+            "point": "Mandatory classes prevent native speakers from feeling overconfident and help them avoid unintentional plagiarism through structured paraphrasing practice.",
+            "vocab": "unintentional plagiarism (đạo văn không cố ý)"
+          },
+          {
+            "point": "Universities benefit from reduced grading burdens on professors when every student submits clearly structured, well-argued assignments.",
+            "vocab": "reduced grading burdens (giảm gánh nặng chấm bài)"
+          }
+        ]
+      },
+      {
+        "heading": "Arguments against making first-year academic writing courses compulsory for all students",
+        "ideas": [
+          {
+            "point": "Students who already demonstrate strong writing skills through entrance exams waste valuable tuition and time repeating basic concepts.",
+            "vocab": "waste valuable tuition (lãng phí học phí quý giá)"
+          },
+          {
+            "point": "Forcing all freshmen into one curriculum strains university budgets and increases class sizes, reducing personalized feedback for non-native speakers.",
+            "vocab": "personalized feedback (phản hồi cá nhân hóa)"
+          },
+          {
+            "point": "STEM majors may find generic essay courses irrelevant compared to technical report writing or coding classes.",
+            "vocab": "technical report writing (viết báo cáo kỹ thuật)"
+          },
+          {
+            "point": "Offering placement tests allows advanced writers to skip introductory courses and take specialized electives instead.",
+            "vocab": "specialized electives (môn tự chọn chuyên sâu)"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "phrase": "academic conventions",
+        "meaning": "các quy chuẩn học thuật",
+        "example": "Every university expects freshmen to follow strict academic conventions in their essays."
+      },
+      {
+        "phrase": "native speakers",
+        "meaning": "người bản ngữ",
+        "example": "Even native speakers struggle with formal grammar and structured argumentation at university."
+      },
+      {
+        "phrase": "unintentional plagiarism",
+        "meaning": "đạo văn không cố ý",
+        "example": "Teaching proper citation methods helps students avoid unintentional plagiarism in research papers."
+      },
+      {
+        "phrase": "placement tests",
+        "meaning": "bài kiểm tra xếp lớp",
+        "example": "Universities can use placement tests to identify students who need extra support."
+      },
+      {
+        "phrase": "critical thinking",
+        "meaning": "tư duy phản biện",
+        "example": "Structured writing courses encourage students to develop strong critical thinking skills early."
+      },
+      {
+        "phrase": "tuition fees",
+        "meaning": "học phí",
+        "example": "Mandatory courses may increase tuition fees for students who already write well."
+      },
+      {
+        "phrase": "class sizes",
+        "meaning": "sĩ số lớp học",
+        "example": "Requiring everyone to attend writing classes often leads to overcrowded class sizes."
+      },
+      {
+        "phrase": "personalized feedback",
+        "meaning": "phản hồi cá nhân hóa",
+        "example": "Instructors struggle to provide personalized feedback when teaching fifty students at once."
+      },
+      {
+        "phrase": "writing proficiency",
+        "meaning": "năng lực viết",
+        "example": "High school grades do not always reflect a student's true writing proficiency."
+      },
+      {
+        "phrase": "specialized electives",
+        "meaning": "các môn tự chọn chuyên sâu",
+        "example": "Advanced writers prefer taking specialized electives rather than repeating basic grammar lessons."
+      }
+    ],
+    "outline": [
+      {
+        "starter": "Making first-year academic writing courses compulsory for all students, regardless of their linguistic background, has sparked considerable debate in higher education.",
+        "guide": "Introduction: Paraphrase đề bài và nêu luận điểm (thesis). Chuyển tính từ 'compulsory' trong câu hỏi thành cụm danh động từ làm chủ ngữ ('Making first-year academic writing courses compulsory...'). Sau đó nêu rõ quan điểm cá nhân (ví dụ: đồng ý rằng nên bắt buộc vì lợi ích chung vượt trội hơn)."
+      },
+      {
+        "starter": "On the one hand, opponents argue that forcing every freshman to take an introductory writing class wastes both institutional resources and student time.",
+        "guide": "Body 1 (Mặt phản đối - Áp dụng CAR): Point: Sinh viên bản ngữ có nền tảng tốt sẽ lãng phí thời gian và làm quá tải lớp học. Context: Nhiều sinh viên đã đạt điểm cao ở bậc phổ thông. Explanation: Khi họ bị xếp chung lớp với người cần hỗ trợ, sĩ số lớp tăng lên, giảng viên không thể đưa ra phản hồi cá nhân hóa (personalized feedback). Example: A STEM major who already writes clearly may feel frustrated repeating basic thesis-statement drills instead of taking coding electives. Result & Link: Điều này gây lãng phí học phí và giảm hiệu quả đào tạo, khiến một số người phản đối việc bắt buộc."
+      },
+      {
+        "starter": "On the other hand, I believe that universal academic writing instruction is essential because high school fluency does not guarantee university-level proficiency.",
+        "guide": "Body 2 (Mặt ủng hộ & Quan điểm cá nhân - Áp dụng CAR): Point: Ngay cả người bản ngữ cũng thiếu các quy chuẩn học thuật chính thống. Context: Sinh viên năm nhất mới chuyển từ môi trường phổ thông lên đại học. Explanation: Giao tiếp trôi chảy bằng tiếng Anh khác hoàn toàn với việc viết bài nghiên cứu khách quan, trích dẫn đúng chuẩn để tránh đạo văn không cố ý (unintentional plagiarism). Example: For instance, a native speaker may use informal idioms or fail to cite a journal article properly in their first sociology paper. Result & Link: Do đó, khóa học bắt buộc giúp mọi sinh viên đạt chuẩn chung, khẳng định rằng việc áp dụng cho tất cả là cần thiết."
+      },
+      {
+        "starter": "In conclusion, while mandatory writing courses may strain university budgets and feel repetitive for a few advanced students, their role in establishing shared academic standards is indispensable.",
+        "guide": "Conclusion: Tóm tắt ngắn gọn hai mặt của vấn đề (tốn nguồn lực nhưng đảm bảo chuẩn học thuật chung) và khẳng định lại lập trường cá nhân một cách dứt khoát."
+      }
+    ],
+    "usedModel": "gemini-4-hydrogen"
+  },
+  {
+    "prompt": "Compare the use of alternative sources of energy, including wind and solar power, and fossil fuels.",
+    "type": "Discussion",
+    "signal": "Cụm từ quyết định: 'Compare the use of alternative sources of energy ... and fossil fuels.' Đây là dạng đề so sánh (nonstandard prompt), gần nhất với dạng Discussion trong IELTS vì yêu cầu phân tích và đối chiếu cả hai nguồn năng lượng. Bạn cần chỉ ra sự khác biệt về lợi ích, hạn chế, tính khả thi và tác động môi trường/kinh tế của cả năng lượng thay thế và nhiên liệu hóa thạch.",
+    "directions": [
+      {
+        "heading": "Alternative Energy (Wind & Solar Power)",
+        "ideas": [
+          {
+            "point": "Wind turbines and solar panels generate electricity without releasing greenhouse gases, directly reducing air pollution and slowing climate change.",
+            "vocab": "clean energy transition (quá trình chuyển đổi sang năng lượng sạch)"
+          },
+          {
+            "point": "Because sunlight and wind are naturally replenished, these sources offer a sustainable power supply that will not run out.",
+            "vocab": "renewable resources (nguồn tài nguyên tái tạo)"
+          },
+          {
+            "point": "Power generation depends heavily on weather conditions, leading to an unstable electricity supply during cloudy or calm days.",
+            "vocab": "intermittent power supply (nguồn cung cấp điện gián đoạn)"
+          },
+          {
+            "point": "Building large-scale solar farms and wind turbines requires significant upfront capital investment and vast amounts of land.",
+            "vocab": "initial installation costs (chi phí lắp đặt ban đầu)"
+          }
+        ]
+      },
+      {
+        "heading": "Fossil Fuels (Coal, Oil & Natural Gas)",
+        "ideas": [
+          {
+            "point": "Existing power plants can operate continuously regardless of the weather, providing a reliable and steady electricity grid for industrial cities.",
+            "vocab": "consistent energy output (sản lượng năng lượng ổn định)"
+          },
+          {
+            "point": "Decades of technological development and established pipelines make extracting and burning fossil fuels relatively cheap for developing nations.",
+            "vocab": "established infrastructure (cơ sở hạ tầng đã phát triển)"
+          },
+          {
+            "point": "Burning coal and oil releases massive amounts of carbon dioxide, accelerating global warming and causing respiratory illnesses in urban populations.",
+            "vocab": "carbon emissions (lượng khí thải carbon)"
+          },
+          {
+            "point": "As finite resources trapped underground, fossil fuels are rapidly depleting, which will eventually cause severe energy shortages and price spikes.",
+            "vocab": "finite natural reserves (trữ lượng tự nhiên có hạn)"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "phrase": "generate electricity",
+        "meaning": "sản xuất điện",
+        "example": "Modern wind turbines can generate electricity without polluting the local environment."
+      },
+      {
+        "phrase": "greenhouse gas emissions",
+        "meaning": "khí thải nhà kính",
+        "example": "Transitioning to solar power significantly cuts down harmful greenhouse gas emissions."
+      },
+      {
+        "phrase": "fossil fuel dependency",
+        "meaning": "sự phụ thuộc vào nhiên liệu hóa thạch",
+        "example": "Many governments are actively seeking ways to reduce fossil fuel dependency."
+      },
+      {
+        "phrase": "renewable energy sources",
+        "meaning": "các nguồn năng lượng tái tạo",
+        "example": "Investing heavily in renewable energy sources secures a cleaner future for everyone."
+      },
+      {
+        "phrase": "reliable power grid",
+        "meaning": "lưới điện đáng tin cậy",
+        "example": "Heavy industries require a reliable power grid to maintain continuous factory operations."
+      },
+      {
+        "phrase": "environmental degradation",
+        "meaning": "sự suy thoái môi trường",
+        "example": "Excessive coal mining inevitably leads to severe environmental degradation and habitat loss."
+      },
+      {
+        "phrase": "upfront financial investment",
+        "meaning": "khoản đầu tư tài chính ban đầu",
+        "example": "Constructing offshore wind farms demands a massive upfront financial investment."
+      },
+      {
+        "phrase": "sustainable development",
+        "meaning": "sự phát triển bền vững",
+        "example": "Balancing economic growth with clean energy is essential for sustainable development."
+      },
+      {
+        "phrase": "energy storage systems",
+        "meaning": "hệ thống lưu trữ năng lượng",
+        "example": "Advanced energy storage systems help stabilize electricity supplies during cloudy weather."
+      },
+      {
+        "phrase": "resource depletion",
+        "meaning": "sự cạn kiệt tài nguyên",
+        "example": "Uncontrolled oil extraction accelerates resource depletion and triggers global economic instability."
+      }
+    ],
+    "outline": [
+      {
+        "starter": "Comparing the utilization of alternative energy sources, such as wind and solar power, with traditional fossil fuels reveals a clear trade-off between environmental sustainability and immediate reliability.",
+        "guide": "Introduction: Paraphrase lại đề bài và nêu luận điểm chính (thesis). Lưu ý biến đổi động từ 'use' trong đề thành danh từ 'the utilization' (sự sử dụng) hoặc danh động từ 'using' làm chủ ngữ để câu văn mang tính học thuật hơn mà không cần ép dùng từ đồng nghĩa gượng ép. Khẳng định rằng hai nguồn năng lượng này có sự đánh đổi rõ rệt giữa tính bền vững và độ ổn định."
+      },
+      {
+        "starter": "On the one hand, alternative energy sources like wind and solar power offer undeniable environmental benefits despite facing consistency challenges.",
+        "guide": "Body 1 (Áp dụng cấu trúc CAR): Topic sentence giới thiệu năng lượng thay thế. Context: Trong bối cảnh biến đổi khí hậu ngày càng nghiêm trọng. Explanation: Cơ chế hoạt động của tấm pin mặt trời và tua-bin gió không đốt cháy nhiên liệu nên không thải khí CO2. Example: Đưa ví dụ thực tế về các trang trại điện gió/mặt trời thay thế nhiệt điện giúp giảm ô nhiễm không khí đô thị. Result: Cải thiện sức khỏe cộng đồng và đảm bảo nguồn cung vô hạn. Link: Tuy nhiên, cần lưu ý nhược điểm phụ thuộc thời tiết để làm bật sự tương phản với nhiên liệu hóa thạch."
+      },
+      {
+        "starter": "On the other hand, fossil fuels remain a dependable and cost-effective energy source, although their extraction and consumption cause severe ecological harm.",
+        "guide": "Body 2 (Áp dụng cấu trúc CAR): Topic sentence giới thiệu nhiên liệu hóa thạch. Context: Đối với các quốc gia đang phát triển hoặc khu công nghiệp nặng cần điện 24/7. Explanation: Nhờ hạ tầng có sẵn và công nghệ hoàn thiện, nhà máy nhiệt điện dễ dàng duy trì sản lượng ổn định với chi phí thấp. Example: Lấy ví dụ về việc các nhà máy sản xuất thép hay bệnh viện lớn vẫn dựa vào lưới điện từ than đá/khí đốt để không bị gián đoạn. Result: Thúc đẩy tăng trưởng kinh tế ngắn hạn nhưng kéo theo hậu quả nóng lên toàn cầu và cạn kiệt tài nguyên. Link: Kết nối lại đề bài bằng cách khẳng định đây là lý do chính khiến việc so sánh hai nguồn này luôn đặt ra bài toán cân bằng."
+      },
+      {
+        "starter": "In conclusion, while fossil fuels currently provide a more stable and accessible energy supply, alternative sources like wind and solar power represent a far more sustainable solution for the future.",
+        "guide": "Conclusion: Tổng hợp trực tiếp (direct synthesis) sự so sánh giữa hai bên mà không đưa thêm ý mới. Tóm gọn rằng nhiên liệu hóa thạch mạnh về tính ổn định và chi phí hiện tại, trong khi năng lượng tái tạo vượt trội về tính bền vững và bảo vệ môi trường lâu dài."
+      }
+    ],
+    "usedModel": "gemini-helium"
+  },
+  {
+    "prompt": "Write an essay on the causes and effects of climate change.",
+    "type": "Two-part Question",
+    "vocabulary": [
+      {
+        "phrase": "burn fossil fuels",
+        "meaning": "đốt nhiên liệu hóa thạch",
+        "example": "Power plants that burn fossil fuels release carbon dioxide."
+      },
+      {
+        "phrase": "forest clearance",
+        "meaning": "phá rừng",
+        "example": "Large-scale forest clearance reduces the amount of carbon stored in trees."
+      },
+      {
+        "phrase": "methane emissions",
+        "meaning": "khí mê-tan phát thải",
+        "example": "Livestock farming contributes to methane emissions through animal digestion."
+      },
+      {
+        "phrase": "energy-intensive industries",
+        "meaning": "ngành tiêu thụ nhiều năng lượng",
+        "example": "Coal-dependent regions often supply electricity to energy-intensive industries."
+      },
+      {
+        "phrase": "rising sea levels",
+        "meaning": "mực nước biển dâng",
+        "example": "Low-lying settlements face more frequent flooding from rising sea levels."
+      },
+      {
+        "phrase": "saltwater intrusion",
+        "meaning": "xâm nhập mặn",
+        "example": "Coastal farmers lose access to fresh water through saltwater intrusion."
+      },
+      {
+        "phrase": "extreme heat",
+        "meaning": "nắng nóng cực đoan",
+        "example": "Periods of extreme heat can damage crops during flowering."
+      },
+      {
+        "phrase": "habitat loss",
+        "meaning": "mất môi trường sống",
+        "example": "Melting sea ice contributes to habitat loss for polar species."
+      },
+      {
+        "phrase": "greenhouse gases",
+        "meaning": "khí nhà kính",
+        "example": "Higher concentrations of greenhouse gases trap more heat."
+      },
+      {
+        "phrase": "food security",
+        "meaning": "an ninh lương thực",
+        "example": "Repeated harvest failures threaten food security in vulnerable regions."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Main causes",
+        "ideas": [
+          {
+            "point": "Power plants that burn fossil fuels release carbon dioxide.",
+            "vocab": "burn fossil fuels · đốt nhiên liệu hóa thạch"
+          },
+          {
+            "point": "Large-scale forest clearance reduces the amount of carbon stored in trees.",
+            "vocab": "forest clearance · phá rừng"
+          },
+          {
+            "point": "Livestock farming contributes to methane emissions through animal digestion.",
+            "vocab": "methane emissions · khí mê-tan phát thải"
+          },
+          {
+            "point": "Coal-dependent regions often supply electricity to energy-intensive industries.",
+            "vocab": "energy-intensive industries · ngành tiêu thụ nhiều năng lượng"
+          }
+        ]
+      },
+      {
+        "heading": "Major consequences",
+        "ideas": [
+          {
+            "point": "Low-lying settlements face more frequent flooding from rising sea levels.",
+            "vocab": "rising sea levels · mực nước biển dâng"
+          },
+          {
+            "point": "Coastal farmers lose access to fresh water through saltwater intrusion.",
+            "vocab": "saltwater intrusion · xâm nhập mặn"
+          },
+          {
+            "point": "Periods of extreme heat can damage crops during flowering.",
+            "vocab": "extreme heat · nắng nóng cực đoan"
+          },
+          {
+            "point": "Melting sea ice contributes to habitat loss for polar species.",
+            "vocab": "habitat loss · mất môi trường sống"
+          }
+        ]
+      }
+    ],
+    "signal": "“Causes and effects” đòi hỏi tách nguồn gây biến đổi khí hậu khỏi hệ quả. Không chuyển thành bài đề xuất giải pháp.",
+    "outline": [
+      {
+        "starter": "Human activities are driving climate change, with serious consequences for coastal communities and food production.",
+        "guide": "“Causes and effects” đòi hỏi tách nguồn gây biến đổi khí hậu khỏi hệ quả. Không chuyển thành bài đề xuất giải pháp."
+      },
+      {
+        "starter": "Burning fossil fuels and clearing forests both increase the amount of carbon dioxide in the atmosphere.",
+        "guide": "Đốt than giải phóng carbon, còn chặt rừng làm giảm hấp thụ CO₂. Giải thích khí nhà kính giữ nhiệt khiến nhiệt độ trung bình tăng."
+      },
+      {
+        "starter": "Rising temperatures put coastal livelihoods and agricultural production at risk.",
+        "guide": "Nước biển dâng đẩy nước mặn sâu vào đồng bằng. Ruộng lúa thiếu nước ngọt nên năng suất và thu nhập giảm, minh họa bằng vùng ven biển Việt Nam."
+      },
+      {
+        "starter": "Emissions and forest loss intensify warming, which in turn threatens the land and water people depend on.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Many governments are spending a lot of money on space exploration missions. Some people think that governments are wasting money and this money should better be spent on addressing more important problems on Earth. Discuss both views and give your own opinion.",
+    "type": "Discussion",
+    "vocabulary": [
+      {
+        "phrase": "satellite imagery",
+        "meaning": "ảnh vệ tinh",
+        "example": "Rescue teams use satellite imagery to locate flooded communities."
+      },
+      {
+        "phrase": "scientific breakthroughs",
+        "meaning": "đột phá khoa học",
+        "example": "Long-term space research can lead to unexpected scientific breakthroughs."
+      },
+      {
+        "phrase": "monitor environmental change",
+        "meaning": "theo dõi biến đổi môi trường",
+        "example": "Orbiting instruments help researchers monitor environmental change across remote regions."
+      },
+      {
+        "phrase": "international cooperation",
+        "meaning": "hợp tác quốc tế",
+        "example": "Joint missions encourage international cooperation by sharing technical expertise."
+      },
+      {
+        "phrase": "limited public funds",
+        "meaning": "nguồn công quỹ hữu hạn",
+        "example": "Governments must allocate limited public funds among competing priorities."
+      },
+      {
+        "phrase": "pressing social needs",
+        "meaning": "nhu cầu xã hội cấp bách",
+        "example": "Housing shortages are among the most pressing social needs in growing cities."
+      },
+      {
+        "phrase": "cost overruns",
+        "meaning": "chi phí vượt dự toán",
+        "example": "Repeated launch delays can cause substantial cost overruns."
+      },
+      {
+        "phrase": "essential infrastructure",
+        "meaning": "cơ sở hạ tầng thiết yếu",
+        "example": "Repairing essential infrastructure can restore safe water to entire communities."
+      },
+      {
+        "phrase": "opportunity cost",
+        "meaning": "chi phí cơ hội",
+        "example": "The opportunity cost of a mission includes projects left unfunded."
+      },
+      {
+        "phrase": "justify public expenditure",
+        "meaning": "biện minh cho chi tiêu công",
+        "example": "Measurable benefits help agencies justify public expenditure on research."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Reasons to explore space",
+        "ideas": [
+          {
+            "point": "Rescue teams use satellite imagery to locate flooded communities.",
+            "vocab": "satellite imagery · ảnh vệ tinh"
+          },
+          {
+            "point": "Long-term space research can lead to unexpected scientific breakthroughs.",
+            "vocab": "scientific breakthroughs · đột phá khoa học"
+          },
+          {
+            "point": "Orbiting instruments help researchers monitor environmental change across remote regions.",
+            "vocab": "monitor environmental change · theo dõi biến đổi môi trường"
+          },
+          {
+            "point": "Joint missions encourage international cooperation by sharing technical expertise.",
+            "vocab": "international cooperation · hợp tác quốc tế"
+          }
+        ]
+      },
+      {
+        "heading": "Priorities on Earth",
+        "ideas": [
+          {
+            "point": "Governments must allocate limited public funds among competing priorities.",
+            "vocab": "limited public funds · nguồn công quỹ hữu hạn"
+          },
+          {
+            "point": "Housing shortages are among the most pressing social needs in growing cities.",
+            "vocab": "pressing social needs · nhu cầu xã hội cấp bách"
+          },
+          {
+            "point": "Repeated launch delays can cause substantial cost overruns.",
+            "vocab": "cost overruns · chi phí vượt dự toán"
+          },
+          {
+            "point": "Repairing essential infrastructure can restore safe water to entire communities.",
+            "vocab": "essential infrastructure · cơ sở hạ tầng thiết yếu"
+          }
+        ]
+      }
+    ],
+    "signal": "“Discuss both views” yêu cầu xét giá trị nghiên cứu và chi phí cơ hội. Nêu tiêu chí để quyết định dự án nào xứng đáng nhận ngân sách.",
+    "outline": [
+      {
+        "starter": "Governments should protect space research with clear public benefits while giving essential services priority over prestige missions.",
+        "guide": "“Discuss both views” yêu cầu xét giá trị nghiên cứu và chi phí cơ hội. Nêu tiêu chí để quyết định dự án nào xứng đáng nhận ngân sách."
+      },
+      {
+        "starter": "Space missions can produce information that would be difficult to collect from the ground.",
+        "guide": "Vệ tinh quan sát vùng rộng sau lũ, giúp cứu hộ tìm tuyến đường còn sử dụng được. Liên hệ lợi ích trực tiếp với lý do dùng tiền công."
+      },
+      {
+        "starter": "However, the opportunity cost of an expensive mission matters when basic services are underfunded.",
+        "guide": "Đặt dự án mang tính biểu tượng cạnh việc cung cấp nước sạch. So sánh số người hưởng lợi và mức khẩn cấp để giải thích lựa chọn ưu tiên."
+      },
+      {
+        "starter": "Public funding should favour urgent needs and missions whose benefits justify the resources they consume.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "An artificial intelligence (AI) content generator like ChatGPT has been abused by some students in the exams, which violates academic integrity in their university. In your essay, present some main causes, negative effects, and possible solutions to this problem.",
+    "type": "Problem & Solution",
+    "vocabulary": [
+      {
+        "phrase": "assessment pressure",
+        "meaning": "áp lực kiểm tra",
+        "example": "Intense assessment pressure may tempt struggling students to seek unauthorised help."
+      },
+      {
+        "phrase": "ambiguous guidelines",
+        "meaning": "hướng dẫn mơ hồ",
+        "example": "Students may misinterpret ambiguous guidelines on acceptable AI assistance."
+      },
+      {
+        "phrase": "distort assessment results",
+        "meaning": "làm sai lệch kết quả đánh giá",
+        "example": "Submitting generated answers can distort assessment results by hiding skill gaps."
+      },
+      {
+        "phrase": "undermine academic integrity",
+        "meaning": "làm suy yếu liêm chính học thuật",
+        "example": "Unacknowledged machine-generated submissions undermine academic integrity and disadvantage honest classmates."
+      },
+      {
+        "phrase": "explicit rules",
+        "meaning": "quy định rõ ràng",
+        "example": "Universities should publish explicit rules distinguishing editing from ghostwriting."
+      },
+      {
+        "phrase": "oral follow-up questions",
+        "meaning": "câu hỏi vấn đáp bổ sung",
+        "example": "Examiners can use oral follow-up questions to check individual understanding."
+      },
+      {
+        "phrase": "supervised writing",
+        "meaning": "viết có giám sát",
+        "example": "Short periods of supervised writing reveal how students develop arguments."
+      },
+      {
+        "phrase": "formative feedback",
+        "meaning": "phản hồi trong quá trình học",
+        "example": "Regular formative feedback builds confidence before high-stakes exams."
+      },
+      {
+        "phrase": "independent reasoning",
+        "meaning": "lập luận độc lập",
+        "example": "Overreliance on generated answers can weaken independent reasoning."
+      },
+      {
+        "phrase": "fair assessment",
+        "meaning": "đánh giá công bằng",
+        "example": "Consistent marking procedures support fair assessment across different classes."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Causes and consequences",
+        "ideas": [
+          {
+            "point": "Intense assessment pressure may tempt struggling students to seek unauthorised help.",
+            "vocab": "assessment pressure · áp lực kiểm tra"
+          },
+          {
+            "point": "Students may misinterpret ambiguous guidelines on acceptable AI assistance.",
+            "vocab": "ambiguous guidelines · hướng dẫn mơ hồ"
+          },
+          {
+            "point": "Submitting generated answers can distort assessment results by hiding skill gaps.",
+            "vocab": "distort assessment results · làm sai lệch kết quả đánh giá"
+          },
+          {
+            "point": "Unacknowledged machine-generated submissions undermine academic integrity and disadvantage honest classmates.",
+            "vocab": "undermine academic integrity · làm suy yếu liêm chính học thuật"
+          }
+        ]
+      },
+      {
+        "heading": "Prevention and assessment",
+        "ideas": [
+          {
+            "point": "Universities should publish explicit rules distinguishing editing from ghostwriting.",
+            "vocab": "explicit rules · quy định rõ ràng"
+          },
+          {
+            "point": "Examiners can use oral follow-up questions to check individual understanding.",
+            "vocab": "oral follow-up questions · câu hỏi vấn đáp bổ sung"
+          },
+          {
+            "point": "Short periods of supervised writing reveal how students develop arguments.",
+            "vocab": "supervised writing · viết có giám sát"
+          },
+          {
+            "point": "Regular formative feedback builds confidence before high-stakes exams.",
+            "vocab": "formative feedback · phản hồi trong quá trình học"
+          }
+        ]
+      }
+    ],
+    "signal": "“Causes, negative effects, and possible solutions” gồm ba nhiệm vụ. Dành một đoạn thân bài cho mỗi nhiệm vụ và giới hạn trong việc lạm dụng AI khi thi.",
+    "outline": [
+      {
+        "starter": "The misuse of AI in university exams stems partly from assessment pressure and calls for changes to how learning is verified.",
+        "guide": "“Causes, negative effects, and possible solutions” gồm ba nhiệm vụ. Dành một đoạn thân bài cho mỗi nhiệm vụ và giới hạn trong việc lạm dụng AI khi thi."
+      },
+      {
+        "starter": "Pressure to secure high marks can tempt poorly prepared students to submit machine-generated answers.",
+        "guide": "Khi điểm cuối kỳ chiếm tỷ trọng lớn và quy định mơ hồ, sinh viên thiếu tự tin có động cơ dùng AI thay cho tự viết. Phân biệt hỗ trợ hợp lệ với làm hộ."
+      },
+      {
+        "starter": "Such submissions make grades unreliable indicators of individual ability.",
+        "guide": "Một bài do AI viết che giấu lỗ hổng lập luận. Giảng viên đánh giá sai năng lực, sinh viên trung thực bị thiệt và người gian lận thiếu kỹ năng ở môn sau."
+      },
+      {
+        "starter": "Universities can reduce misuse by clarifying permitted assistance and checking how students reach their conclusions.",
+        "guide": "Cho ví dụ quy định rõ trước kỳ thi và phần vấn đáp ngắn sau bài viết. Yêu cầu giải thích một ví dụ trong bài giúp xác minh lập luận, tránh suy đoán bằng công cụ phát hiện AI."
+      },
+      {
+        "starter": "Clear rules and checks on individual reasoning can protect the credibility of university assessment.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Community gardens would bring many benefits to FPT University. Do you agree? Write an argumentative essay to support your opinion.",
+    "type": "Opinion",
+    "vocabulary": [
+      {
+        "phrase": "hands-on learning",
+        "meaning": "học qua thực hành",
+        "example": "A campus garden supports hands-on learning through simple irrigation experiments."
+      },
+      {
+        "phrase": "cross-disciplinary collaboration",
+        "meaning": "hợp tác liên ngành",
+        "example": "Designing automated watering systems encourages cross-disciplinary collaboration among FPT students."
+      },
+      {
+        "phrase": "a sense of belonging",
+        "meaning": "cảm giác thuộc về tập thể",
+        "example": "Regular gardening sessions can give newcomers a sense of belonging."
+      },
+      {
+        "phrase": "reduce food waste",
+        "meaning": "giảm lãng phí thực phẩm",
+        "example": "Composting vegetable scraps can help campus kitchens reduce food waste."
+      },
+      {
+        "phrase": "maintenance costs",
+        "meaning": "chi phí bảo dưỡng",
+        "example": "Starting with raised beds can keep maintenance costs manageable."
+      },
+      {
+        "phrase": "shared responsibility",
+        "meaning": "trách nhiệm chung",
+        "example": "Rotating duties promote shared responsibility for keeping the garden healthy."
+      },
+      {
+        "phrase": "volunteer shortages",
+        "meaning": "tình trạng thiếu tình nguyện viên",
+        "example": "Exam periods may cause volunteer shortages when plants need watering."
+      },
+      {
+        "phrase": "efficient irrigation",
+        "meaning": "tưới tiêu hiệu quả",
+        "example": "Moisture sensors support efficient irrigation by preventing unnecessary watering."
+      },
+      {
+        "phrase": "green spaces",
+        "meaning": "không gian xanh",
+        "example": "Students can relax in green spaces between demanding classes."
+      },
+      {
+        "phrase": "student-led initiatives",
+        "meaning": "sáng kiến do sinh viên dẫn dắt",
+        "example": "Small grants can sustain student-led initiatives across academic terms."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Educational and social benefits",
+        "ideas": [
+          {
+            "point": "A campus garden supports hands-on learning through simple irrigation experiments.",
+            "vocab": "hands-on learning · học qua thực hành"
+          },
+          {
+            "point": "Designing automated watering systems encourages cross-disciplinary collaboration among FPT students.",
+            "vocab": "cross-disciplinary collaboration · hợp tác liên ngành"
+          },
+          {
+            "point": "Regular gardening sessions can give newcomers a sense of belonging.",
+            "vocab": "a sense of belonging · cảm giác thuộc về tập thể"
+          },
+          {
+            "point": "Composting vegetable scraps can help campus kitchens reduce food waste.",
+            "vocab": "reduce food waste · giảm lãng phí thực phẩm"
+          }
+        ]
+      },
+      {
+        "heading": "Practical conditions",
+        "ideas": [
+          {
+            "point": "Starting with raised beds can keep maintenance costs manageable.",
+            "vocab": "maintenance costs · chi phí bảo dưỡng"
+          },
+          {
+            "point": "Rotating duties promote shared responsibility for keeping the garden healthy.",
+            "vocab": "shared responsibility · trách nhiệm chung"
+          },
+          {
+            "point": "Exam periods may cause volunteer shortages when plants need watering.",
+            "vocab": "volunteer shortages · tình trạng thiếu tình nguyện viên"
+          },
+          {
+            "point": "Moisture sensors support efficient irrigation by preventing unnecessary watering.",
+            "vocab": "efficient irrigation · tưới tiêu hiệu quả"
+          }
+        ]
+      }
+    ],
+    "signal": "“Do you agree?” yêu cầu bảo vệ ý kiến về vườn cộng đồng tại FPT. Đề xuất hoạt động khả thi, không khẳng định trường đã triển khai.",
+    "outline": [
+      {
+        "starter": "I agree that a community garden could enrich life at FPT University if students share responsibility for its upkeep.",
+        "guide": "“Do you agree?” yêu cầu bảo vệ ý kiến về vườn cộng đồng tại FPT. Đề xuất hoạt động khả thi, không khẳng định trường đã triển khai."
+      },
+      {
+        "starter": "A campus garden could turn classroom concepts into practical projects for students from different majors.",
+        "guide": "Sinh viên công nghệ thử cảm biến độ ẩm, nhóm kinh doanh so sánh chi phí nước. Dữ liệu thật buộc hai nhóm cùng điều chỉnh phương án tưới."
+      },
+      {
+        "starter": "Shared gardening could also help newcomers build friendships, provided that maintenance is organised fairly.",
+        "guide": "Tân sinh viên gặp anh chị khóa trên trong các buổi chăm cây cố định. Để tránh vườn bỏ hoang mùa thi, câu lạc bộ có thể luân phiên trực và bắt đầu từ khu nhỏ."
+      },
+      {
+        "starter": "A modest, well-managed garden would give FPT students both practical experience and a stronger sense of belonging.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Many believe that using performance-enhancing drugs should be banned in sport. What is your opinion? Present your argument or thesis statement in the introduction. In the essay body, write three paragraphs, with each being on causes, effects, and solutions to using drugs to boost performance among athletes. End your essay with a concluding paragraph.",
+    "type": "Problem & Solution",
+    "vocabulary": [
+      {
+        "phrase": "competitive pressure",
+        "meaning": "áp lực cạnh tranh",
+        "example": "Intense competitive pressure can push athletes towards prohibited substances."
+      },
+      {
+        "phrase": "financial incentives",
+        "meaning": "động lực tài chính",
+        "example": "Large win bonuses create financial incentives to take dangerous shortcuts."
+      },
+      {
+        "phrase": "long-term health risks",
+        "meaning": "nguy cơ sức khỏe dài hạn",
+        "example": "Some athletes underestimate the long-term health risks associated with doping."
+      },
+      {
+        "phrase": "an unfair advantage",
+        "meaning": "lợi thế không công bằng",
+        "example": "Banned substances can give competitors an unfair advantage over clean athletes."
+      },
+      {
+        "phrase": "random drug testing",
+        "meaning": "kiểm tra doping ngẫu nhiên",
+        "example": "Independent officials can conduct random drug testing throughout the season."
+      },
+      {
+        "phrase": "consistent sanctions",
+        "meaning": "chế tài nhất quán",
+        "example": "Governing bodies need consistent sanctions to deter deliberate violations."
+      },
+      {
+        "phrase": "confidential counselling",
+        "meaning": "tư vấn bảo mật",
+        "example": "Athletes facing pressure from coaches should receive confidential counselling."
+      },
+      {
+        "phrase": "anti-doping education",
+        "meaning": "giáo dục phòng chống doping",
+        "example": "Youth programmes can integrate anti-doping education into regular training."
+      },
+      {
+        "phrase": "protect clean athletes",
+        "meaning": "bảo vệ vận động viên không dùng doping",
+        "example": "Transparent procedures help protect clean athletes from unfair competition."
+      },
+      {
+        "phrase": "the integrity of sport",
+        "meaning": "tính liêm chính của thể thao",
+        "example": "Repeated doping scandals threaten the integrity of sport and public confidence."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Motives and damage",
+        "ideas": [
+          {
+            "point": "Intense competitive pressure can push athletes towards prohibited substances.",
+            "vocab": "competitive pressure · áp lực cạnh tranh"
+          },
+          {
+            "point": "Large win bonuses create financial incentives to take dangerous shortcuts.",
+            "vocab": "financial incentives · động lực tài chính"
+          },
+          {
+            "point": "Some athletes underestimate the long-term health risks associated with doping.",
+            "vocab": "long-term health risks · nguy cơ sức khỏe dài hạn"
+          },
+          {
+            "point": "Banned substances can give competitors an unfair advantage over clean athletes.",
+            "vocab": "an unfair advantage · lợi thế không công bằng"
+          }
+        ]
+      },
+      {
+        "heading": "Enforcement and prevention",
+        "ideas": [
+          {
+            "point": "Independent officials can conduct random drug testing throughout the season.",
+            "vocab": "random drug testing · kiểm tra doping ngẫu nhiên"
+          },
+          {
+            "point": "Governing bodies need consistent sanctions to deter deliberate violations.",
+            "vocab": "consistent sanctions · chế tài nhất quán"
+          },
+          {
+            "point": "Athletes facing pressure from coaches should receive confidential counselling.",
+            "vocab": "confidential counselling · tư vấn bảo mật"
+          },
+          {
+            "point": "Youth programmes can integrate anti-doping education into regular training.",
+            "vocab": "anti-doping education · giáo dục phòng chống doping"
+          }
+        ]
+      }
+    ],
+    "signal": "Đề yêu cầu nêu quan điểm về lệnh cấm ở mở bài và đúng ba đoạn thân bài theo thứ tự causes, effects, solutions. Dùng “the use of performance-enhancing drugs” làm chủ ngữ.",
+    "outline": [
+      {
+        "starter": "I support a ban on performance-enhancing drugs because they endanger athletes and undermine fair competition.",
+        "guide": "Đề yêu cầu nêu quan điểm về lệnh cấm ở mở bài và đúng ba đoạn thân bài theo thứ tự causes, effects, solutions. Dùng “the use of performance-enhancing drugs” làm chủ ngữ."
+      },
+      {
+        "starter": "The pressure to retain a place on a team can make prohibited substances seem attractive.",
+        "guide": "Một vận động viên sắp hết hợp đồng lo mất suất sau chấn thương. Nhu cầu trở lại nhanh khiến họ xem nhẹ rủi ro dài hạn."
+      },
+      {
+        "starter": "Doping harms both the health of individual athletes and the fairness of the contest.",
+        "guide": "Phân tích nguy cơ tim mạch của một số chất kích thích. Khi người dùng thuốc thắng, đối thủ sạch chịu áp lực bắt chước, làm giảm niềm tin vào thành tích."
+      },
+      {
+        "starter": "To make the ban effective, sporting bodies should combine independent testing with preventive support.",
+        "guide": "Kiểm tra đột xuất tăng khả năng phát hiện. Tư vấn y tế độc lập giúp người bị ép dùng thuốc có lựa chọn an toàn. Liên hệ hai biện pháp với động cơ ở đoạn đầu."
+      },
+      {
+        "starter": "A credible ban must combine consistent enforcement with support for athletes facing pressure to dope.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Nowadays, the average life expectancy of people has increased significantly in many developed countries. What are the possible causes of this trend? Do you think this is a positive or negative development?",
+    "type": "Two-part Question",
+    "vocabulary": [
+      {
+        "phrase": "early detection",
+        "meaning": "phát hiện sớm",
+        "example": "Routine screening enables early detection of cancers that are easier to treat."
+      },
+      {
+        "phrase": "access to clean water",
+        "meaning": "khả năng tiếp cận nước sạch",
+        "example": "Wider access to clean water reduces deaths from infectious diseases."
+      },
+      {
+        "phrase": "improved road safety",
+        "meaning": "an toàn giao thông được cải thiện",
+        "example": "Better vehicle design and improved road safety prevent premature deaths."
+      },
+      {
+        "phrase": "manage chronic conditions",
+        "meaning": "kiểm soát bệnh mạn tính",
+        "example": "Affordable medication helps patients manage chronic conditions for decades."
+      },
+      {
+        "phrase": "intergenerational support",
+        "meaning": "hỗ trợ giữa các thế hệ",
+        "example": "Healthy grandparents provide intergenerational support by caring for young children."
+      },
+      {
+        "phrase": "retain skilled workers",
+        "meaning": "giữ chân lao động lành nghề",
+        "example": "Longer working lives allow businesses to retain skilled workers as mentors."
+      },
+      {
+        "phrase": "long-term care costs",
+        "meaning": "chi phí chăm sóc dài hạn",
+        "example": "Rising long-term care costs can place pressure on household budgets."
+      },
+      {
+        "phrase": "a shrinking workforce",
+        "meaning": "lực lượng lao động thu hẹp",
+        "example": "An ageing population may leave a shrinking workforce supporting more retirees."
+      },
+      {
+        "phrase": "extend life expectancy",
+        "meaning": "kéo dài tuổi thọ trung bình",
+        "example": "Vaccination and access to clean water can extend life expectancy."
+      },
+      {
+        "phrase": "preventive healthcare",
+        "meaning": "chăm sóc sức khỏe dự phòng",
+        "example": "Investment in preventive healthcare can reduce the incidence of chronic illness."
+      },
+      {
+        "phrase": "strain pension systems",
+        "meaning": "gây áp lực lên hệ thống lương hưu",
+        "example": "An ageing population can strain pension systems when the workforce shrinks."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Why people live longer",
+        "ideas": [
+          {
+            "point": "Routine screening enables early detection of cancers that are easier to treat.",
+            "vocab": "early detection · phát hiện sớm"
+          },
+          {
+            "point": "Wider access to clean water reduces deaths from infectious diseases.",
+            "vocab": "access to clean water · khả năng tiếp cận nước sạch"
+          },
+          {
+            "point": "Better vehicle design and improved road safety prevent premature deaths.",
+            "vocab": "improved road safety · an toàn giao thông được cải thiện"
+          },
+          {
+            "point": "Affordable medication helps patients manage chronic conditions for decades.",
+            "vocab": "manage chronic conditions · kiểm soát bệnh mạn tính"
+          }
+        ]
+      },
+      {
+        "heading": "Effects of longer lives",
+        "ideas": [
+          {
+            "point": "Healthy grandparents provide intergenerational support by caring for young children.",
+            "vocab": "intergenerational support · hỗ trợ giữa các thế hệ"
+          },
+          {
+            "point": "Longer working lives allow businesses to retain skilled workers as mentors.",
+            "vocab": "retain skilled workers · giữ chân lao động lành nghề"
+          },
+          {
+            "point": "Rising long-term care costs can place pressure on household budgets.",
+            "vocab": "long-term care costs · chi phí chăm sóc dài hạn"
+          },
+          {
+            "point": "An ageing population may leave a shrinking workforce supporting more retirees.",
+            "vocab": "a shrinking workforce · lực lượng lao động thu hẹp"
+          }
+        ]
+      }
+    ],
+    "signal": "“What are the possible causes” hỏi nguyên nhân, còn “positive or negative” cần đánh giá rõ. Dùng “increased longevity” thay cho “people live longer”.",
+    "outline": [
+      {
+        "starter": "Increased longevity in wealthy countries reflects improvements in prevention and treatment, and I see it as a largely positive development.",
+        "guide": "“What are the possible causes” hỏi nguyên nhân, còn “positive or negative” cần đánh giá rõ. Dùng “increased longevity” thay cho “people live longer”."
+      },
+      {
+        "starter": "Earlier detection and better treatment allow more people to survive conditions that once shortened their lives.",
+        "guide": "Khám định kỳ phát hiện cao huyết áp trước biến chứng. Điều trị lâu dài giảm nguy cơ đột quỵ, giải thích vì sao nhiều người sống đến tuổi cao hơn."
+      },
+      {
+        "starter": "The social value of longer lives depends largely on how many additional years people spend in good health.",
+        "guide": "Thừa nhận chi phí chăm sóc tăng, rồi xét người nghỉ hưu khỏe mạnh hỗ trợ trông trẻ, giúp cha mẹ đi làm. Nêu vì sao lợi ích này đáng kể khi có y tế dự phòng."
+      },
+      {
+        "starter": "Longer lives are a gain overall, particularly when health services help older people remain independent.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "It is becoming increasingly common for students to take courses online rather than in face-to-face classes. Why are more students choosing this way of learning? Is this a positive or a negative development?",
+    "type": "Two-part Question",
+    "vocabulary": [
+      {
+        "phrase": "reduce travel expenses",
+        "meaning": "giảm chi phí đi lại",
+        "example": "Students who attend lectures online can reduce travel expenses."
+      },
+      {
+        "phrase": "self-paced learning",
+        "meaning": "học theo tốc độ cá nhân",
+        "example": "Recorded lectures support self-paced learning by allowing students to replay difficult explanations."
+      },
+      {
+        "phrase": "balance work and study",
+        "meaning": "cân bằng công việc và học tập",
+        "example": "Evening webinars help employed students balance work and study."
+      },
+      {
+        "phrase": "a wider range of courses",
+        "meaning": "nhiều khóa học đa dạng hơn",
+        "example": "Online platforms offer a wider range of courses than small local colleges."
+      },
+      {
+        "phrase": "develop digital literacy",
+        "meaning": "phát triển năng lực sử dụng công nghệ",
+        "example": "Online assignments help learners develop digital literacy through collaborative research."
+      },
+      {
+        "phrase": "widen educational inequality",
+        "meaning": "làm gia tăng bất bình đẳng giáo dục",
+        "example": "Unreliable internet connections can widen educational inequality in rural areas."
+      },
+      {
+        "phrase": "maintain concentration",
+        "meaning": "duy trì sự tập trung",
+        "example": "Students sharing crowded homes may struggle to maintain concentration during lectures."
+      },
+      {
+        "phrase": "peer support",
+        "meaning": "sự hỗ trợ của bạn học",
+        "example": "Virtual study groups can provide peer support for isolated learners."
+      },
+      {
+        "phrase": "flexible study schedules",
+        "meaning": "lịch học linh hoạt",
+        "example": "Flexible study schedules allow working adults to complete a degree."
+      },
+      {
+        "phrase": "overcome geographical barriers",
+        "meaning": "vượt qua trở ngại về khoảng cách",
+        "example": "Online courses help rural students overcome geographical barriers to higher education."
+      },
+      {
+        "phrase": "face-to-face interaction",
+        "meaning": "tương tác trực tiếp",
+        "example": "Limited face-to-face interaction can leave new students feeling isolated."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Why students study online",
+        "ideas": [
+          {
+            "point": "Students who attend lectures online can reduce travel expenses.",
+            "vocab": "reduce travel expenses · giảm chi phí đi lại"
+          },
+          {
+            "point": "Recorded lectures support self-paced learning by allowing students to replay difficult explanations.",
+            "vocab": "self-paced learning · học theo tốc độ cá nhân"
+          },
+          {
+            "point": "Evening webinars help employed students balance work and study.",
+            "vocab": "balance work and study · cân bằng công việc và học tập"
+          },
+          {
+            "point": "Online platforms offer a wider range of courses than small local colleges.",
+            "vocab": "a wider range of courses · nhiều khóa học đa dạng hơn"
+          }
+        ]
+      },
+      {
+        "heading": "Benefits and drawbacks",
+        "ideas": [
+          {
+            "point": "Online assignments help learners develop digital literacy through collaborative research.",
+            "vocab": "develop digital literacy · phát triển năng lực sử dụng công nghệ"
+          },
+          {
+            "point": "Unreliable internet connections can widen educational inequality in rural areas.",
+            "vocab": "widen educational inequality · làm gia tăng bất bình đẳng giáo dục"
+          },
+          {
+            "point": "Students sharing crowded homes may struggle to maintain concentration during lectures.",
+            "vocab": "maintain concentration · duy trì sự tập trung"
+          },
+          {
+            "point": "Virtual study groups can provide peer support for isolated learners.",
+            "vocab": "peer support · sự hỗ trợ của bạn học"
+          }
+        ]
+      }
+    ],
+    "signal": "“Why” yêu cầu lý do chọn học trực tuyến. Câu hỏi thứ hai yêu cầu đánh giá xu hướng. Dùng “the shift to online study” làm chủ ngữ.",
+    "outline": [
+      {
+        "starter": "The shift to online study is driven by flexibility and generally benefits students who would otherwise struggle to attend classes.",
+        "guide": "“Why” yêu cầu lý do chọn học trực tuyến. Câu hỏi thứ hai yêu cầu đánh giá xu hướng. Dùng “the shift to online study” làm chủ ngữ."
+      },
+      {
+        "starter": "Students with unpredictable schedules often choose online courses because they can control when they study.",
+        "guide": "Một sinh viên đổi ca có thể xem bài giảng ghi hình sau giờ làm. Giải thích vì sao điều này tác động tới quyết định đăng ký từ đầu."
+      },
+      {
+        "starter": "Wider access to education can outweigh the loss of spontaneous classroom interaction.",
+        "guide": "Thừa nhận khó hỏi ngay khi chưa hiểu. Đối chiếu với người ở xa nay có thể hoàn thành bằng cấp và nêu cách giờ tư vấn trực tuyến giảm bất lợi."
+      },
+      {
+        "starter": "On balance, flexible access makes online learning a positive trend where students can still obtain regular feedback.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Some people think robots are very important to human future development, while others think they are dangerous and have negative effects on society. Discuss both these views and give your own opinion.",
+    "type": "Discussion",
+    "vocabulary": [
+      {
+        "phrase": "perform delicate procedures",
+        "meaning": "thực hiện thủ thuật tinh vi",
+        "example": "Robotic instruments help surgeons perform delicate procedures through small incisions."
+      },
+      {
+        "phrase": "improve production efficiency",
+        "meaning": "nâng cao hiệu suất sản xuất",
+        "example": "Robots improve production efficiency by assembling parts around the clock."
+      },
+      {
+        "phrase": "assist older adults",
+        "meaning": "hỗ trợ người cao tuổi",
+        "example": "Home robots can assist older adults with physically demanding chores."
+      },
+      {
+        "phrase": "explore hazardous environments",
+        "meaning": "khám phá môi trường nguy hiểm",
+        "example": "Rescue teams use robots to explore hazardous environments after earthquakes."
+      },
+      {
+        "phrase": "widen the skills gap",
+        "meaning": "gia tăng khoảng cách kỹ năng",
+        "example": "Rapid automation may widen the skills gap between technicians and manual workers."
+      },
+      {
+        "phrase": "pose safety risks",
+        "meaning": "gây nguy cơ mất an toàn",
+        "example": "Malfunctioning machines can pose safety risks to nearby employees."
+      },
+      {
+        "phrase": "erode human contact",
+        "meaning": "làm giảm tiếp xúc giữa người với người",
+        "example": "Replacing care visits with machines may erode human contact for isolated patients."
+      },
+      {
+        "phrase": "raise privacy concerns",
+        "meaning": "gây lo ngại về quyền riêng tư",
+        "example": "Domestic robots equipped with cameras raise privacy concerns for families."
+      },
+      {
+        "phrase": "automate repetitive tasks",
+        "meaning": "tự động hóa công việc lặp lại",
+        "example": "Manufacturers use robots to automate repetitive tasks on assembly lines."
+      },
+      {
+        "phrase": "displace workers",
+        "meaning": "khiến người lao động mất việc",
+        "example": "Rapid automation can displace workers who lack access to retraining."
+      },
+      {
+        "phrase": "reduce workplace injuries",
+        "meaning": "giảm chấn thương tại nơi làm việc",
+        "example": "Robots that handle hazardous materials can reduce workplace injuries."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Benefits of robotics",
+        "ideas": [
+          {
+            "point": "Robotic instruments help surgeons perform delicate procedures through small incisions.",
+            "vocab": "perform delicate procedures · thực hiện thủ thuật tinh vi"
+          },
+          {
+            "point": "Robots improve production efficiency by assembling parts around the clock.",
+            "vocab": "improve production efficiency · nâng cao hiệu suất sản xuất"
+          },
+          {
+            "point": "Home robots can assist older adults with physically demanding chores.",
+            "vocab": "assist older adults · hỗ trợ người cao tuổi"
+          },
+          {
+            "point": "Rescue teams use robots to explore hazardous environments after earthquakes.",
+            "vocab": "explore hazardous environments · khám phá môi trường nguy hiểm"
+          }
+        ]
+      },
+      {
+        "heading": "Risks to society",
+        "ideas": [
+          {
+            "point": "Rapid automation may widen the skills gap between technicians and manual workers.",
+            "vocab": "widen the skills gap · gia tăng khoảng cách kỹ năng"
+          },
+          {
+            "point": "Malfunctioning machines can pose safety risks to nearby employees.",
+            "vocab": "pose safety risks · gây nguy cơ mất an toàn"
+          },
+          {
+            "point": "Replacing care visits with machines may erode human contact for isolated patients.",
+            "vocab": "erode human contact · làm giảm tiếp xúc giữa người với người"
+          },
+          {
+            "point": "Domestic robots equipped with cameras raise privacy concerns for families.",
+            "vocab": "raise privacy concerns · gây lo ngại về quyền riêng tư"
+          }
+        ]
+      }
+    ],
+    "signal": "“Discuss both these views” cần trình bày lợi ích và nguy cơ, rồi nêu quan điểm. Dùng “the deployment of robots” để nói về cách xã hội ứng dụng robot.",
+    "outline": [
+      {
+        "starter": "Robots can advance human development, although their use needs safeguards for displaced workers.",
+        "guide": "“Discuss both these views” cần trình bày lợi ích và nguy cơ, rồi nêu quan điểm. Dùng “the deployment of robots” để nói về cách xã hội ứng dụng robot."
+      },
+      {
+        "starter": "Robots are particularly valuable when a task would expose a human worker to serious danger.",
+        "guide": "Sau một vụ rò rỉ hóa chất, robot mang cảm biến vào vùng nguy hiểm. Dữ liệu giúp đội cứu hộ xác định khu vực an toàn mà không mạo hiểm tính mạng."
+      },
+      {
+        "starter": "Automation can nevertheless harm communities that rely on a single type of routine work.",
+        "guide": "Khi nhà máy tự động hóa đóng gói, lao động thiếu kỹ năng sửa máy có thể thất nghiệp. So sánh với nơi đào tạo lại trước khi chuyển đổi để bảo vệ lập trường có điều kiện."
+      },
+      {
+        "starter": "Robotics offers substantial benefits if employers share the costs of helping workers adapt.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "It is important to take risks in both their professional and personal lives. Do you think the advantages of taking risks outweigh the disadvantages?",
+    "type": "Advantages & Disadvantages",
+    "vocabulary": [
+      {
+        "phrase": "seize new opportunities",
+        "meaning": "nắm bắt cơ hội mới",
+        "example": "Moving abroad allows graduates to seize new opportunities in emerging industries."
+      },
+      {
+        "phrase": "build resilience",
+        "meaning": "rèn khả năng phục hồi",
+        "example": "Learning from unsuccessful projects can help entrepreneurs build resilience."
+      },
+      {
+        "phrase": "drive innovation",
+        "meaning": "thúc đẩy đổi mới",
+        "example": "Companies that experiment with unfamiliar technologies can drive innovation."
+      },
+      {
+        "phrase": "expand social networks",
+        "meaning": "mở rộng mạng lưới quan hệ",
+        "example": "Joining an unfamiliar community can help newcomers expand social networks."
+      },
+      {
+        "phrase": "jeopardise job security",
+        "meaning": "đe dọa sự ổn định việc làm",
+        "example": "Leaving a permanent position for a startup can jeopardise job security."
+      },
+      {
+        "phrase": "incur substantial debt",
+        "meaning": "gánh khoản nợ lớn",
+        "example": "Founders who borrow heavily may incur substantial debt if sales fall."
+      },
+      {
+        "phrase": "strain family relationships",
+        "meaning": "gây căng thẳng trong gia đình",
+        "example": "Relocating without consulting a partner can strain family relationships."
+      },
+      {
+        "phrase": "emotional distress",
+        "meaning": "đau khổ về tinh thần",
+        "example": "Repeated setbacks without adequate support may cause lasting emotional distress."
+      },
+      {
+        "phrase": "take calculated risks",
+        "meaning": "chấp nhận rủi ro có tính toán",
+        "example": "Entrepreneurs who take calculated risks often test demand before investing heavily."
+      },
+      {
+        "phrase": "weigh the potential consequences",
+        "meaning": "cân nhắc những hệ quả có thể xảy ra",
+        "example": "Employees should weigh the potential consequences before leaving a secure job."
+      },
+      {
+        "phrase": "financial security",
+        "meaning": "sự ổn định về tài chính",
+        "example": "Changing careers without savings may threaten a family's financial security."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Potential gains",
+        "ideas": [
+          {
+            "point": "Moving abroad allows graduates to seize new opportunities in emerging industries.",
+            "vocab": "seize new opportunities · nắm bắt cơ hội mới"
+          },
+          {
+            "point": "Learning from unsuccessful projects can help entrepreneurs build resilience.",
+            "vocab": "build resilience · rèn khả năng phục hồi"
+          },
+          {
+            "point": "Companies that experiment with unfamiliar technologies can drive innovation.",
+            "vocab": "drive innovation · thúc đẩy đổi mới"
+          },
+          {
+            "point": "Joining an unfamiliar community can help newcomers expand social networks.",
+            "vocab": "expand social networks · mở rộng mạng lưới quan hệ"
+          }
+        ]
+      },
+      {
+        "heading": "Possible losses",
+        "ideas": [
+          {
+            "point": "Leaving a permanent position for a startup can jeopardise job security.",
+            "vocab": "jeopardise job security · đe dọa sự ổn định việc làm"
+          },
+          {
+            "point": "Founders who borrow heavily may incur substantial debt if sales fall.",
+            "vocab": "incur substantial debt · gánh khoản nợ lớn"
+          },
+          {
+            "point": "Relocating without consulting a partner can strain family relationships.",
+            "vocab": "strain family relationships · gây căng thẳng trong gia đình"
+          },
+          {
+            "point": "Repeated setbacks without adequate support may cause lasting emotional distress.",
+            "vocab": "emotional distress · đau khổ về tinh thần"
+          }
+        ]
+      }
+    ],
+    "signal": "“Outweigh” cần cân mức độ lợi và hại trong cả nghề nghiệp lẫn đời sống riêng. Phân biệt rủi ro có tính toán với liều lĩnh.",
+    "outline": [
+      {
+        "starter": "I believe calculated risks usually bring more lasting benefits than harm in both work and private life.",
+        "guide": "“Outweigh” cần cân mức độ lợi và hại trong cả nghề nghiệp lẫn đời sống riêng. Phân biệt rủi ro có tính toán với liều lĩnh."
+      },
+      {
+        "starter": "Taking a manageable risk can open opportunities that familiar routines rarely provide.",
+        "guide": "Một nhân viên nhận dự án khó để học quản lý. Liên hệ người chuyển đến thành phố mới mở rộng quan hệ. Cả hai đều tích lũy kỹ năng hoặc quan hệ lâu dài."
+      },
+      {
+        "starter": "The strongest objection is that failure can threaten financial and emotional stability.",
+        "guide": "Phân tích nguy cơ nghỉ việc khi chưa có dự phòng. Đối chiếu với thử kinh doanh ngoài giờ, giải thích vì sao có thể giới hạn thiệt hại trong khi giữ cơ hội phát triển."
+      },
+      {
+        "starter": "Where potential losses are affordable, the lasting gains from taking risks justify temporary uncertainty.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Some people think that competition at work, at school, and in daily life is a good thing. Others believe we should cooperate more rather than compete with each other. Discuss both these views and give your own opinion.",
+    "type": "Discussion",
+    "vocabulary": [
+      {
+        "phrase": "raise performance standards",
+        "meaning": "nâng chuẩn hiệu suất",
+        "example": "Friendly rivalry can raise performance standards across an entire sales team."
+      },
+      {
+        "phrase": "encourage creative thinking",
+        "meaning": "khuyến khích tư duy sáng tạo",
+        "example": "Design competitions encourage creative thinking by rewarding original solutions."
+      },
+      {
+        "phrase": "identify individual strengths",
+        "meaning": "nhận diện thế mạnh cá nhân",
+        "example": "School tournaments help teachers identify individual strengths that group grades may hide."
+      },
+      {
+        "phrase": "cope with setbacks",
+        "meaning": "ứng phó với thất bại",
+        "example": "Competitive sports teach children to cope with setbacks after losing a match."
+      },
+      {
+        "phrase": "pool resources",
+        "meaning": "gộp nguồn lực",
+        "example": "Small businesses can pool resources to afford shared delivery services."
+      },
+      {
+        "phrase": "share specialist knowledge",
+        "meaning": "chia sẻ kiến thức chuyên môn",
+        "example": "Doctors and engineers share specialist knowledge when developing medical devices."
+      },
+      {
+        "phrase": "resolve conflicts",
+        "meaning": "giải quyết xung đột",
+        "example": "Group projects teach students to resolve conflicts through discussion."
+      },
+      {
+        "phrase": "build social cohesion",
+        "meaning": "tăng gắn kết xã hội",
+        "example": "Neighbours who organise local events together can build social cohesion."
+      },
+      {
+        "phrase": "foster healthy competition",
+        "meaning": "khuyến khích cạnh tranh lành mạnh",
+        "example": "Teachers can foster healthy competition by rewarding improvement as well as high scores."
+      },
+      {
+        "phrase": "work towards a common goal",
+        "meaning": "cùng hướng đến mục tiêu chung",
+        "example": "Group projects teach students to work towards a common goal."
+      },
+      {
+        "phrase": "undermine mutual trust",
+        "meaning": "làm suy giảm niềm tin lẫn nhau",
+        "example": "Individual sales targets can undermine mutual trust when colleagues compete for clients."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Arguments for competition",
+        "ideas": [
+          {
+            "point": "Friendly rivalry can raise performance standards across an entire sales team.",
+            "vocab": "raise performance standards · nâng chuẩn hiệu suất"
+          },
+          {
+            "point": "Design competitions encourage creative thinking by rewarding original solutions.",
+            "vocab": "encourage creative thinking · khuyến khích tư duy sáng tạo"
+          },
+          {
+            "point": "School tournaments help teachers identify individual strengths that group grades may hide.",
+            "vocab": "identify individual strengths · nhận diện thế mạnh cá nhân"
+          },
+          {
+            "point": "Competitive sports teach children to cope with setbacks after losing a match.",
+            "vocab": "cope with setbacks · ứng phó với thất bại"
+          }
+        ]
+      },
+      {
+        "heading": "Arguments for cooperation",
+        "ideas": [
+          {
+            "point": "Small businesses can pool resources to afford shared delivery services.",
+            "vocab": "pool resources · gộp nguồn lực"
+          },
+          {
+            "point": "Doctors and engineers share specialist knowledge when developing medical devices.",
+            "vocab": "share specialist knowledge · chia sẻ kiến thức chuyên môn"
+          },
+          {
+            "point": "Group projects teach students to resolve conflicts through discussion.",
+            "vocab": "resolve conflicts · giải quyết xung đột"
+          },
+          {
+            "point": "Neighbours who organise local events together can build social cohesion.",
+            "vocab": "build social cohesion · tăng gắn kết xã hội"
+          }
+        ]
+      }
+    ],
+    "signal": "“Discuss both these views” yêu cầu xét cả cạnh tranh và hợp tác. Dùng ví dụ ở trường, nơi làm việc hoặc đời sống để xác định khi nào mỗi cách hiệu quả.",
+    "outline": [
+      {
+        "starter": "Competition can sharpen individual effort, but cooperation is usually more valuable when people depend on one another.",
+        "guide": "“Discuss both these views” yêu cầu xét cả cạnh tranh và hợp tác. Dùng ví dụ ở trường, nơi làm việc hoặc đời sống để xác định khi nào mỗi cách hiệu quả."
+      },
+      {
+        "starter": "Clear competition gives individuals an incentive to practise beyond their usual level.",
+        "guide": "Một cuộc thi hùng biện khiến học sinh tập phát âm hằng ngày để vượt bạn. Liên hệ cuộc chạy bộ cộng đồng và giải thích vai trò của mục tiêu đo được."
+      },
+      {
+        "starter": "In a team, however, rewarding only the best individual can discourage people from sharing information.",
+        "guide": "Nhân viên giữ khách hàng cho riêng mình khi chỉ tính doanh số cá nhân. Chỉ tiêu nhóm khiến họ chia sẻ đầu mối, cải thiện kết quả chung."
+      },
+      {
+        "starter": "Competition suits individual practice, whereas cooperation should take priority where success is shared.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "In some countries, more young people are choosing to work from home instead of going to the office. Do the advantages of this trend outweigh the disadvantages?",
+    "type": "Advantages & Disadvantages",
+    "vocabulary": [
+      {
+        "phrase": "save commuting time",
+        "meaning": "tiết kiệm thời gian đi lại",
+        "example": "Remote employees save commuting time and can exercise before work."
+      },
+      {
+        "phrase": "geographical flexibility",
+        "meaning": "linh hoạt về nơi ở",
+        "example": "Greater geographical flexibility lets graduates live in towns with lower rents."
+      },
+      {
+        "phrase": "accommodate caring responsibilities",
+        "meaning": "đáp ứng trách nhiệm chăm sóc gia đình",
+        "example": "Flexible schedules can accommodate caring responsibilities without forcing employees to resign."
+      },
+      {
+        "phrase": "reduce office distractions",
+        "meaning": "giảm xao nhãng ở văn phòng",
+        "example": "Quiet home workspaces can reduce office distractions during demanding tasks."
+      },
+      {
+        "phrase": "professional isolation",
+        "meaning": "cảm giác cô lập trong công việc",
+        "example": "New recruits may experience professional isolation without regular contact with colleagues."
+      },
+      {
+        "phrase": "limited career visibility",
+        "meaning": "ít được ghi nhận trong công việc",
+        "example": "Remote staff may face limited career visibility when managers reward office attendance."
+      },
+      {
+        "phrase": "inadequate working conditions",
+        "meaning": "điều kiện làm việc không đầy đủ",
+        "example": "Young renters often face inadequate working conditions in shared apartments."
+      },
+      {
+        "phrase": "delay decision-making",
+        "meaning": "làm chậm quá trình ra quyết định",
+        "example": "Waiting for replies across time zones can delay decision-making."
+      },
+      {
+        "phrase": "cut commuting costs",
+        "meaning": "cắt giảm chi phí đi lại",
+        "example": "Remote work helps young employees cut commuting costs and save time."
+      },
+      {
+        "phrase": "blur the boundaries",
+        "meaning": "làm mờ ranh giới",
+        "example": "Working from home can blur the boundaries between work and family life."
+      },
+      {
+        "phrase": "informal mentoring",
+        "meaning": "sự hướng dẫn không chính thức",
+        "example": "Junior employees may miss out on informal mentoring when working remotely."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Advantages of remote work",
+        "ideas": [
+          {
+            "point": "Remote employees save commuting time and can exercise before work.",
+            "vocab": "save commuting time · tiết kiệm thời gian đi lại"
+          },
+          {
+            "point": "Greater geographical flexibility lets graduates live in towns with lower rents.",
+            "vocab": "geographical flexibility · linh hoạt về nơi ở"
+          },
+          {
+            "point": "Flexible schedules can accommodate caring responsibilities without forcing employees to resign.",
+            "vocab": "accommodate caring responsibilities · đáp ứng trách nhiệm chăm sóc gia đình"
+          },
+          {
+            "point": "Quiet home workspaces can reduce office distractions during demanding tasks.",
+            "vocab": "reduce office distractions · giảm xao nhãng ở văn phòng"
+          }
+        ]
+      },
+      {
+        "heading": "Costs of working remotely",
+        "ideas": [
+          {
+            "point": "New recruits may experience professional isolation without regular contact with colleagues.",
+            "vocab": "professional isolation · cảm giác cô lập trong công việc"
+          },
+          {
+            "point": "Remote staff may face limited career visibility when managers reward office attendance.",
+            "vocab": "limited career visibility · ít được ghi nhận trong công việc"
+          },
+          {
+            "point": "Young renters often face inadequate working conditions in shared apartments.",
+            "vocab": "inadequate working conditions · điều kiện làm việc không đầy đủ"
+          },
+          {
+            "point": "Waiting for replies across time zones can delay decision-making.",
+            "vocab": "delay decision-making · làm chậm quá trình ra quyết định"
+          }
+        ]
+      }
+    ],
+    "signal": "“Outweigh” đòi hỏi so sánh lợi ích và bất lợi cho người lao động trẻ. Nêu rõ tiêu chí đánh giá, chẳng hạn phát triển nghề nghiệp lâu dài.",
+    "outline": [
+      {
+        "starter": "For young employees, the savings from working at home may not outweigh the professional guidance lost in a fully remote job.",
+        "guide": "“Outweigh” đòi hỏi so sánh lợi ích và bất lợi cho người lao động trẻ. Nêu rõ tiêu chí đánh giá, chẳng hạn phát triển nghề nghiệp lâu dài."
+      },
+      {
+        "starter": "Avoiding a daily commute can make an entry-level salary go further.",
+        "guide": "Nêu chi phí vé xe và thời gian đi lại của người mới đi làm. Thời gian tiết kiệm có thể dùng học chứng chỉ, tạo lợi ích cụ thể."
+      },
+      {
+        "starter": "New recruits, however, often learn by observing how experienced colleagues handle unfamiliar situations.",
+        "guide": "Một nhân viên mới bỏ lỡ cách đồng nghiệp xử lý khiếu nại vì các cuộc gọi diễn ra riêng. Phản hồi chậm khiến lỗi lặp lại, ảnh hưởng thăng tiến lâu hơn khoản tiết kiệm hằng ngày."
+      },
+      {
+        "starter": "Unless firms provide regular mentoring, the long-term learning costs can exceed the immediate savings for beginners.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Many people believe that good planning is the key factor to success in life, while hard work and supportive relationships are important. Discuss both views and give your opinion.",
+    "type": "Discussion",
+    "vocabulary": [
+      {
+        "phrase": "allocate resources efficiently",
+        "meaning": "phân bổ nguồn lực hiệu quả",
+        "example": "Clear budgets help founders allocate resources efficiently before launching a product."
+      },
+      {
+        "phrase": "anticipate potential obstacles",
+        "meaning": "dự liệu trở ngại",
+        "example": "Project managers who anticipate potential obstacles can prepare alternative suppliers."
+      },
+      {
+        "phrase": "track progress",
+        "meaning": "theo dõi tiến độ",
+        "example": "Weekly targets help students track progress and adjust revision plans."
+      },
+      {
+        "phrase": "prioritise urgent tasks",
+        "meaning": "ưu tiên công việc cấp bách",
+        "example": "A daily schedule helps employees prioritise urgent tasks before deadlines."
+      },
+      {
+        "phrase": "consistent practice",
+        "meaning": "luyện tập đều đặn",
+        "example": "Musicians develop technical precision through consistent practice over many years."
+      },
+      {
+        "phrase": "seek constructive feedback",
+        "meaning": "tìm kiếm góp ý mang tính xây dựng",
+        "example": "Graduates who seek constructive feedback can correct mistakes early in their careers."
+      },
+      {
+        "phrase": "emotional support",
+        "meaning": "hỗ trợ tinh thần",
+        "example": "Families provide emotional support when candidates face repeated rejection."
+      },
+      {
+        "phrase": "professional connections",
+        "meaning": "mối quan hệ nghề nghiệp",
+        "example": "Strong professional connections can introduce young entrepreneurs to potential investors."
+      },
+      {
+        "phrase": "set realistic milestones",
+        "meaning": "đặt các mốc tiến độ thực tế",
+        "example": "Students who set realistic milestones can track their progress throughout the semester."
+      },
+      {
+        "phrase": "sustain motivation",
+        "meaning": "duy trì động lực",
+        "example": "Encouragement from friends can sustain motivation when progress is slow."
+      },
+      {
+        "phrase": "put plans into practice",
+        "meaning": "đưa kế hoạch vào thực tế",
+        "example": "Consistent effort helps people put plans into practice despite unexpected setbacks."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Why planning matters",
+        "ideas": [
+          {
+            "point": "Clear budgets help founders allocate resources efficiently before launching a product.",
+            "vocab": "allocate resources efficiently · phân bổ nguồn lực hiệu quả"
+          },
+          {
+            "point": "Project managers who anticipate potential obstacles can prepare alternative suppliers.",
+            "vocab": "anticipate potential obstacles · dự liệu trở ngại"
+          },
+          {
+            "point": "Weekly targets help students track progress and adjust revision plans.",
+            "vocab": "track progress · theo dõi tiến độ"
+          },
+          {
+            "point": "A daily schedule helps employees prioritise urgent tasks before deadlines.",
+            "vocab": "prioritise urgent tasks · ưu tiên công việc cấp bách"
+          }
+        ]
+      },
+      {
+        "heading": "Effort and relationships",
+        "ideas": [
+          {
+            "point": "Musicians develop technical precision through consistent practice over many years.",
+            "vocab": "consistent practice · luyện tập đều đặn"
+          },
+          {
+            "point": "Graduates who seek constructive feedback can correct mistakes early in their careers.",
+            "vocab": "seek constructive feedback · tìm kiếm góp ý mang tính xây dựng"
+          },
+          {
+            "point": "Families provide emotional support when candidates face repeated rejection.",
+            "vocab": "emotional support · hỗ trợ tinh thần"
+          },
+          {
+            "point": "Strong professional connections can introduce young entrepreneurs to potential investors.",
+            "vocab": "professional connections · mối quan hệ nghề nghiệp"
+          }
+        ]
+      }
+    ],
+    "signal": "“Discuss both views” yêu cầu cân vai trò lập kế hoạch với cả nỗ lực và quan hệ hỗ trợ. Nêu yếu tố bạn cho là quyết định nhất.",
+    "outline": [
+      {
+        "starter": "Planning gives people direction, but sustained effort supported by others is more decisive in achieving long-term goals.",
+        "guide": "“Discuss both views” yêu cầu cân vai trò lập kế hoạch với cả nỗ lực và quan hệ hỗ trợ. Nêu yếu tố bạn cho là quyết định nhất."
+      },
+      {
+        "starter": "A realistic plan turns an ambitious goal into a sequence of manageable decisions.",
+        "guide": "Sinh viên chia luận văn thành mốc đọc tài liệu, thu thập dữ liệu và sửa bản thảo. Nhờ phát hiện trễ tiến độ sớm, họ còn thời gian điều chỉnh."
+      },
+      {
+        "starter": "Even a detailed timetable achieves little unless people work consistently and seek help when difficulties arise.",
+        "guide": "Khi khảo sát thiếu người trả lời, sinh viên phải liên hệ thêm người tham gia và nhờ giảng viên góp ý. Chỉ ra hành động và hỗ trợ đã cứu kế hoạch ra sao."
+      },
+      {
+        "starter": "Plans are useful guides, but persistent work and timely advice determine whether those plans succeed.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  },
+  {
+    "prompt": "Some people think that all university students should be required to participate in environmental protection projects in their free time. They believe this would benefit both the individual student and society as a whole. Do you agree or disagree?",
+    "type": "Opinion",
+    "vocabulary": [
+      {
+        "phrase": "develop environmental awareness",
+        "meaning": "nâng cao nhận thức môi trường",
+        "example": "Waste audits help students develop environmental awareness by revealing everyday consumption patterns."
+      },
+      {
+        "phrase": "reduce campus waste",
+        "meaning": "giảm rác thải trong trường",
+        "example": "Student recycling teams can reduce campus waste by sorting reusable materials."
+      },
+      {
+        "phrase": "strengthen teamwork skills",
+        "meaning": "củng cố kỹ năng làm việc nhóm",
+        "example": "Planning a river clean-up helps students strengthen teamwork skills."
+      },
+      {
+        "phrase": "benefit local communities",
+        "meaning": "mang lại lợi ích cho cộng đồng địa phương",
+        "example": "Student tree-planting projects benefit local communities by providing shade."
+      },
+      {
+        "phrase": "respect individual autonomy",
+        "meaning": "tôn trọng quyền tự quyết cá nhân",
+        "example": "Universities can respect individual autonomy by letting students choose their own causes."
+      },
+      {
+        "phrase": "academic workload",
+        "meaning": "khối lượng học tập",
+        "example": "Extra duties during exams may increase an already demanding academic workload."
+      },
+      {
+        "phrase": "place an unfair burden on",
+        "meaning": "đặt gánh nặng bất công lên",
+        "example": "Unpaid duties can place an unfair burden on students supporting their families."
+      },
+      {
+        "phrase": "undermine intrinsic motivation",
+        "meaning": "làm suy giảm động lực tự thân",
+        "example": "Compulsory participation may undermine intrinsic motivation by turning volunteering into an obligation."
+      },
+      {
+        "phrase": "take civic responsibility",
+        "meaning": "nhận trách nhiệm với cộng đồng",
+        "example": "Students learn to take civic responsibility by organising neighbourhood clean-ups."
+      },
+      {
+        "phrase": "restore local habitats",
+        "meaning": "phục hồi môi trường sống tại địa phương",
+        "example": "University volunteers can restore local habitats by planting native trees."
+      },
+      {
+        "phrase": "compulsory community service",
+        "meaning": "hoạt động phục vụ cộng đồng bắt buộc",
+        "example": "Compulsory community service may place extra pressure on students with part-time jobs."
+      }
+    ],
+    "directions": [
+      {
+        "heading": "Reasons to require participation",
+        "ideas": [
+          {
+            "point": "Waste audits help students develop environmental awareness by revealing everyday consumption patterns.",
+            "vocab": "develop environmental awareness · nâng cao nhận thức môi trường"
+          },
+          {
+            "point": "Student recycling teams can reduce campus waste by sorting reusable materials.",
+            "vocab": "reduce campus waste · giảm rác thải trong trường"
+          },
+          {
+            "point": "Planning a river clean-up helps students strengthen teamwork skills.",
+            "vocab": "strengthen teamwork skills · củng cố kỹ năng làm việc nhóm"
+          },
+          {
+            "point": "Student tree-planting projects benefit local communities by providing shade.",
+            "vocab": "benefit local communities · mang lại lợi ích cho cộng đồng địa phương"
+          }
+        ]
+      },
+      {
+        "heading": "Reasons to keep it voluntary",
+        "ideas": [
+          {
+            "point": "Universities can respect individual autonomy by letting students choose their own causes.",
+            "vocab": "respect individual autonomy · tôn trọng quyền tự quyết cá nhân"
+          },
+          {
+            "point": "Extra duties during exams may increase an already demanding academic workload.",
+            "vocab": "academic workload · khối lượng học tập"
+          },
+          {
+            "point": "Unpaid duties can place an unfair burden on students supporting their families.",
+            "vocab": "place an unfair burden on · đặt gánh nặng bất công lên"
+          },
+          {
+            "point": "Compulsory participation may undermine intrinsic motivation by turning volunteering into an obligation.",
+            "vocab": "undermine intrinsic motivation · làm suy giảm động lực tự thân"
+          }
+        ]
+      }
+    ],
+    "signal": "Từ khóa “all”, “required” và “in their free time” giới hạn phạm vi. Có thể ủng hộ hoạt động môi trường nhưng phản đối áp dụng bắt buộc cho mọi sinh viên.",
+    "outline": [
+      {
+        "starter": "Environmental projects benefit students and communities, yet universities should not require everyone to participate outside class.",
+        "guide": "Từ khóa “all”, “required” và “in their free time” giới hạn phạm vi. Có thể ủng hộ hoạt động môi trường nhưng phản đối áp dụng bắt buộc cho mọi sinh viên."
+      },
+      {
+        "starter": "Practical conservation work can teach students skills while improving their neighbourhoods.",
+        "guide": "Nhóm sinh viên kiểm toán rác trong trường, học cách phân tích dữ liệu rồi đề xuất vị trí thùng phân loại. Nối kỹ năng cá nhân với kết quả cộng đồng."
+      },
+      {
+        "starter": "A compulsory commitment outside class places unequal demands on students with limited free time.",
+        "guide": "So sánh sinh viên phải làm ca tối với người có thời gian rảnh. Đề xuất dự án tính tín chỉ trong giờ học để đạt mục tiêu mà không buộc sinh viên mất thu nhập."
+      },
+      {
+        "starter": "Universities should make environmental work widely accessible while allowing students to choose when and how to contribute.",
+        "guide": "Tổng hợp hai luận điểm trên bằng lời của bạn. Giữ đúng phạm vi câu hỏi và không thêm dẫn chứng mới."
+      }
+    ]
+  }
+]

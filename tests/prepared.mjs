@@ -1,3 +1,4 @@
+import { count } from "../src/wordCount.js";
 import { chromium } from "playwright";
 import { catalog } from "../src/bank.js";
 import { readFileSync } from "node:fs";
@@ -45,6 +46,21 @@ try {
     await p.locator(".entry").nth(i).click();
     assert.equal(await p.locator(".saved-analysis p").textContent(), q.prompt);
     assert.equal(await p.locator(".pick").count(), ideas.length);
+    const [min, max = min] = q.target.split("–").map(Number);
+    const n = count(a.modelEssay);
+    assert.ok(n >= min && n <= max, q.id + " " + n);
+    assert.equal(a.wordTarget, q.target);
+    assert.ok(a.readingVi.length > 90 && /[ạ-ỹ]/.test(a.readingVi));
+    await click("Phân tích");
+    await p.getByText(a.readingVi, { exact: true }).waitFor();
+    await click("Bài mẫu");
+    const paras = await p.locator(".model-text p").allTextContents();
+    assert.ok(paras.length >= 4);
+    assert.equal(paras.join("\n\n"), a.modelEssay);
+    assert.equal(
+      await p.locator(".model-reading small").textContent(),
+      n + " từ · Đề yêu cầu " + q.target + " từ",
+    );
     await click("Dàn bài");
     await p.getByText(a.outline.at(-1).starter, { exact: true }).waitFor();
     await click("Từ vựng");

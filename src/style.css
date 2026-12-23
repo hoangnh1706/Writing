@@ -898,3 +898,15 @@ del {
 .saved-analysis {margin: 12px 0 18px;padding: 14px 16px;border-radius: 12px;background:#f1f8f6;color:#213e39}
 .saved-analysis small {display:flex;align-items:center;gap:6px;color:#166453;font-weight:600}
 .saved-analysis p {font-size:14px;line-height:1.55;margin-top:6px}
+.scroll {container-type:inline-size}
+.scroll .reading-tabs {display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.scroll .reading-tabs button {padding:9px 2px;white-space:nowrap}
+@container (min-width: 465px) {
+  .scroll .reading-tabs {grid-template-columns:repeat(6,1fr)}
+}
+.model-reading .reading-guide {border-left:3px solid var(--accent);padding-left:14px;margin:16px 0;font-size:15px;line-height:1.65}
+.model-reading .reading-guide p + p {margin-top:10px}
+.model-reading h3 {font-size:18px;margin-top:24px}
+.model-reading small {color:#176553;font-weight:600}
+.model-text {font-size:16px;line-height:1.8;margin:18px 0 24px;overflow-wrap:anywhere}
+.model-text p+p {margin-top:1em}

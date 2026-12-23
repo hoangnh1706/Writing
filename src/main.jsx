@@ -1,3 +1,4 @@
+import { count } from "./wordCount.js";
 import analyses from "./analyses.json";
 import { windowsConfig } from "./models";
 import { Guide } from "./Guide";
@@ -55,8 +56,35 @@ function getLocalConfig() {
     : null;
 }
 const start = read("current", bank[0]);
-const count = (s) =>
-  s.match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu)?.length || 0;
+function ModelReading({ data, analysisOnly }) {
+  return (
+    <section className="model-reading">
+      <div className="reading-guide">
+        <h4>Phân tích đề · {data.type}</h4>
+        {analysisOnly && <p>{data.signal}</p>}
+        <p>{data.readingVi}</p>
+      </div>
+      {analysisOnly ? (
+        <p className="muted">
+          Đề yêu cầu {data.wordTarget} từ. Mở tab Bài mẫu để xem cách triển
+          khai.
+        </p>
+      ) : (
+        <>
+          <h3>Bài mẫu · Mục tiêu band 7.5+</h3>
+          <small>
+            {count(data.modelEssay)} từ · Đề yêu cầu {data.wordTarget} từ
+          </small>
+          <div className="model-text" lang="en">
+            {data.modelEssay.split("\n\n").map((paragraph, i) => (
+              <p key={i}>{paragraph}</p>
+            ))}
+          </div>
+        </>
+      )}
+    </section>
+  );
+}
 function Clock({ stop }) {
   const [seconds, S] = useState(2400),
     [end, E] = useState(0);
@@ -208,6 +236,7 @@ function App() {
     text = exam ? exam.essay : demo ? demoText : draft.essay || "",
     savedAnalysis = byPrompt.get(q.prompt),
     data = exam ? null : demo ? sample : savedAnalysis || draft.analysis,
+    hasReading = Boolean(!exam && !demo && savedAnalysis?.modelEssay),
     n = count(text);
   function store(k, v) {
     try {
@@ -630,9 +659,9 @@ function App() {
                     </div>
                   )}
                   {data && (
-                    <div className="tabs">
-                      {["Đề gốc", "Ý tưởng", "Dàn bài", "Từ vựng"].map(
-                        (label, i) => (
+                    <div className={hasReading ? "tabs reading-tabs" : "tabs"}>
+                      {(hasReading ? [0, 5, 1, 2, 3, 4] : [0, 1, 2, 3]).map(
+                        (i) => (
                           <button
                             key={i}
                             className={tab === i ? "active" : ""}
@@ -643,7 +672,16 @@ function App() {
                                 ?.scrollTo(0, 0);
                             }}
                           >
-                            {label}
+                            {
+                              [
+                                "Đề gốc",
+                                "Ý tưởng",
+                                "Dàn bài",
+                                "Từ vựng",
+                                "Bài mẫu",
+                                "Phân tích",
+                              ][i]
+                            }
                           </button>
                         ),
                       )}
@@ -658,7 +696,12 @@ function App() {
                       <p lang="en">{current.prompt}</p>
                     </div>
                   ) : null}
-                  {tab && data ? (
+                  {hasReading && (tab === 4 || tab === 5) ? (
+                    <ModelReading
+                      data={savedAnalysis}
+                      analysisOnly={tab === 5}
+                    />
+                  ) : tab && data ? (
                     <Reference
                       tab={tab}
                       data={data}

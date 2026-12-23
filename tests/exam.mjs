@@ -25,6 +25,7 @@ try {
     if (!i) await p.screenshot({ path: "output/exam.png" });
     assert.equal(await p.getByText("Phân tích đề").count(), 0);
     assert.equal(await p.getByText("Từ vựng").count(), 0);
+    assert.equal(await p.locator(".reading-tabs, .model-reading").count(), 0);
     for (const [n, msg] of [
       [min - 1, "Còn thiếu 1 từ"],
       [min, "Đạt yêu cầu"],

@@ -1,3 +1,4 @@
+import CloudAccess from "./CloudAccess";
 import {
   modelOrder,
   defaultGemini,
@@ -226,13 +227,17 @@ export function Settings({ config, save, localConfig }) {
       {localConfig && (
         <div className="note">
           {local ? (
-            <>
-              <b>Gemini · Đã cấu hình trên Windows</b>
-              <p>
-                Khóa được mở tự động trên máy này. Đề và bài chỉ gửi tới Google
-                khi bạn yêu cầu phân tích hoặc chấm bài.
-              </p>
-            </>
+            __CLOUD_GEMINI__ ? (
+              <CloudAccess />
+            ) : (
+              <>
+                <b>Gemini · Đã cấu hình trên Windows</b>
+                <p>
+                  Khóa được mở tự động trên máy này. Đề và bài chỉ gửi tới
+                  Google khi bạn yêu cầu phân tích hoặc chấm bài.
+                </p>
+              </>
+            )
           ) : (
             <button
               type="button"
@@ -245,7 +250,9 @@ export function Settings({ config, save, localConfig }) {
                 E("");
               }}
             >
-              Dùng Gemini đã lưu trên Windows
+              {__CLOUD_GEMINI__
+                ? "Dùng Gemini trên Vercel"
+                : "Dùng Gemini đã lưu trên Windows"}
             </button>
           )}
         </div>

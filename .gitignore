@@ -8,3 +8,6 @@ output/
 *.key
 *.log
 KET-QUA-GEMINI.md
+
+.vercel
+.env*

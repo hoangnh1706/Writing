@@ -49,7 +49,8 @@ import {
 const draftKey = (x) =>
   x.copyId || (x.id != null ? "bank-" + x.id : "custom-" + x.prompt);
 function getLocalConfig() {
-  return typeof __LOCAL_GEMINI__ !== "undefined" && __LOCAL_GEMINI__
+  return __CLOUD_GEMINI__ ||
+    (typeof __LOCAL_GEMINI__ !== "undefined" && __LOCAL_GEMINI__)
     ? windowsConfig(read("models", null))
     : null;
 }
@@ -475,13 +476,19 @@ function App() {
                 </button>
                 <button
                   title={
-                    config?.local ? "Gemini đã kết nối trên máy này" : "Cài đặt"
+                    config?.local
+                      ? __CLOUD_GEMINI__
+                        ? "Cài đặt Gemini"
+                        : "Gemini đã kết nối trên máy này"
+                      : "Cài đặt"
                   }
                   aria-label="Cài đặt"
                   onClick={() => M("settings")}
                 >
                   <Settings />
-                  {config?.local && <span className="online" />}
+                  {config?.local && !__CLOUD_GEMINI__ && (
+                    <span className="online" />
+                  )}
                 </button>
               </div>
             </>

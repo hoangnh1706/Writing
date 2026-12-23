@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+output/
+
+*.dpapi
+*.pem
+*.key
+*.log
+KET-QUA-GEMINI.md
